@@ -13,7 +13,11 @@ Ne jamais publier sur l'autre compte. Connecteur Windsor : `instagram`.
 - Vérifier chaque fait et chiffre par recherche web. Utiliser « environ », « peut-être » en cas de doute.
 
 ## 2. Script (texte de voix off)
-Français, tutoiement, phrases courtes, nombres écrits en toutes lettres, 150 à 190 mots (3,2 mots/s). Structure : hook « Et si ... ? » avec conséquence choc, ligne de rétention, explication simple, escalade (une idée par phrase courte), retournement, CTA « Dis-moi en commentaire : ... ». Pas d'emojis, pas de parenthèses. Première phrase = la question du hook = légende de la publication.
+Français, tutoiement, phrases courtes, nombres écrits en toutes lettres, 150 à 190 mots (3,2 mots/s). Structure obligatoire, trois hooks à la suite dans les 8 premières secondes :
+  1. Hook 1, stopper le scroll : « Et si ... ? » (ou question choc) suivi d'une conséquence choc chiffrée.
+  2. Hook 2, créer la curiosité : une phrase qui annonce que ce qui va se passer ensuite est surprenant, sans le révéler (ex. « Et ce qui arrive en premier, personne ne s'y attend. »).
+  3. Hook 3, verrouiller l'attention : une promesse de récompense à la fin (ex. « Reste jusqu'à la fin, parce que le pire n'arrive qu'à la dernière seconde. »).
+  Puis : explication simple, escalade (une idée par phrase courte, toujours plus spectaculaire), retournement final, CTA « Dis-moi en commentaire : ... » qui renvoie au hook 1. Pas d'emojis, pas de parenthèses. Première phrase = la question du hook = légende de la publication.
 Écrire `text.txt` : le script propre, une ligne par paragraphe, sans balises.
 
 ## 3. Voix ElevenLabs

@@ -1,0 +1,64 @@
+/* ---------- scènes partie 2 ---------- */
+const BLUE='#3B82F6',GOLDM='#F5B700',PINK='#FF9FB8';
+const stars2=(T)=>{let s='';for(let k=0;k<22;k++){const tw=0.5+0.5*Math.sin(T*3+k*2);s+=spark(rnd(k)*W,160+rnd(k+7)*1500,10+rnd(k+3)*14,'#fff',0).replace('fill="#fff"',`fill="#fff" opacity="${f(0.3+0.6*tw)}"`)}return s};
+const bars=(lt,sel,labels,vals,cols)=>{let b='';vals.forEach((v,i)=>{const p=eb((lt-0.15*i)/0.4),hh=v/10*700*p;b+=R(100+i*(880/vals.length)+20,1300-hh,880/vals.length-40,hh,cols[i],26,ST(8))+TX(100+i*(880/vals.length)+(880/vals.length)/2,1360,labels[i],vals.length>3?30:40,DK)+TX(100+i*(880/vals.length)+(880/vals.length)/2,1300-hh-20,String(v).replace('.',','),56,cols[i])});return b};
+/* 0 hook */
+S(0,2.82,(lt,d,T)=>{const P=[[0,-300,0.5],[-60,-60,0.6],[60,-20,0.6],[-70,10,0.6],[0,-130,0.5]];const pn=P.slice(0,Math.min(5,Math.floor(lt/0.4))).map(p=>[p[0],p[1],p[2]*eb((lt-0.1)/0.3)]);return bgMed(T,'#FFEFF2','#FFC7D3')+bodyM(540,900,1.35,T,{pain:pn})+G(`translate(540 1450) scale(${f(eb((lt-0.3)/0.4))})`,whiteChip(0,0,'TOP 5',CORAL,1.5,80))},{pill:['LES 5 PIRES','DOULEURS DU CORPS',{col:CORAL}]});
+/* 1 partie 2 podium */
+S(2.82,5.05,(lt,d,T)=>bgMed(T,'#EAFBF8','#C4F1EA')+R(160,1000,300,300,TEAL,24,ST(9))+R(460,820,300,480,CORAL,24,ST(9))+TX(310,1190,'2',200,'#fff')+TX(610,1090,'1',260,'#fff')+G(`translate(540 560) scale(${f(eb(lt/0.4))})`,R(-300,-110,600,220,'#fff',60,ST(10,TEAL))+TX(0,-10,'PARTIE',70,TEAL)+TX(0,80,'DEUX',80,CORAL)),{pill:['PARTIE 2','LES 2 PREMIÈRES PLACES']});
+/* 2 jusqu'à la fin */
+S(5.05,6.26,(lt,d,T)=>{const p=eo(lt/1.0);return bgMed(T)+R(120,880,840,80,'#fff',40,ST(8,TEAL))+R(130,890,f(820*p),60,TEAL,30)+G(`translate(${f(130+820*p)} 790) rotate(${f(-20+p*40)})`,R(-60,-26,120,52,CORAL,26,ST(7))+R(0,-26,60,52,'#fff',26,ST(7)))+TX(900,1080,'FIN',70,CORAL)+G(`translate(540 1300) scale(${f(eb((lt-0.2)/0.4))})`,TX(0,0,'JUSQU’À LA FIN',76,DK))},{pill:['RESTE JUSQU’À LA FIN','LA N°1 EST EXTRÊME']});
+/* 3 numéro un écrase */
+S(6.26,8.96,(lt,d,T)=>{const H=[0.4,0.45,0.5,0.58,1.0];let b='';H.forEach((h,i)=>{const p=eb((lt-0.15*i)/0.35);const hh=h*620*p;b+=R(130+i*165,1300-hh,140,hh,i===4?CORAL:TEAL,26,ST(8))+(i===4?G(`translate(${200+i*165} ${f(1300-hh-60)}) rotate(${f(Math.sin(T*5)*6)})`,TX(0,0,'?',150,CORAL,`stroke="${DK}" stroke-width="10" paint-order="stroke"`)):'')});return bgMed(T,'#FFEFF2','#FFC7D3')+b+TX(540,1400,'5   4   3   2   1',50,DK)},{pill:['LA NUMÉRO UN','ÉCRASE TOUT',{col:CORAL}]});
+/* 4 rappel */
+S(8.96,14.69,(lt,d,T)=>{const tile=(x,t0,inner,lab,col)=>G(`translate(${x} 860) scale(${f(eb((lt-t0)/0.35))})`,R(-150,-250,300,520,'#fff',44,ST(8,col))+inner+TX(0,230,lab,34,col));return bgMed(T,'#EAFBE0','#C6EBAE')+tile(190,0.3,gallbladderM(0,-30,0.5,T,0.0),'BILIAIRES',TEAL)+tile(540,3.3,kidney(0,-30,1.1),'RÉNAUX',BLUE)+tile(890,4.4,pancreasM(0,-30,0.5,T,0),'PANCRÉATITE',VIO)+G(`translate(540 1250) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'RAPPEL PARTIE 1',LEAF,1.1,60))},{pill:['DANS LA PARTIE 1','TU AS VU…',{col:LEAF}]});
+/* 5a rang 2 */
+S(14.69,16.8,(lt,d,T)=>rankSlam(2,'ACCOUCHEMENT',lt,T,'#E84C88'),{pill:['PLACE N°2','L’ACCOUCHEMENT',{col:'#E84C88'}]});
+/* 5b note 7,2 */
+S(16.8,18.26,(lt,d,T)=>bgMed(T,'#FFEFF5','#FFC7DD')+G(`translate(540 860) scale(${f(eb(lt/0.35))})`,scoreCard(0,0,1.45,'7,2','#E84C88',eo((lt-0.3)/1.0))),{pill:['ACCOUCHEMENT','7,2 SUR 10',{col:'#E84C88'}]});
+/* 6a contractions */
+S(18.26,20.68,(lt,d,T)=>bgMed(T,'#FFEFF5','#FFC7DD')+uterusM(540,820,1.5,T,1)+G(`translate(540 1370) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'DE PLUS EN PLUS FORT',CORAL,1.0,60)),{pill:['L’UTÉRUS','SE CONTRACTE',{col:'#E84C88'}]});
+/* 6b vagues */
+S(20.68,22.75,(lt,d,T)=>{let d1='';const n=120;for(let i=0;i<=n;i++){const u=i/n;const y=Math.abs(Math.sin(u*Math.PI*4))*(0.4+0.6*u)*(i<=n*clamp(lt/1.8)?1:0);if(i<=n*clamp(lt/1.8))d1+=(d1?' L':'M')+f(120+u*840)+','+f(1150-y*520)}return bgMed(T,'#FFEFF5','#FFC7DD')+R(100,560,880,700,'#fff',40,ST(8,'#E84C88'))+`<path d="${d1}" fill="none" stroke="#E84C88" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`+G(`translate(540 1380) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'PAR VAGUES, DES HEURES',CORAL,0.95,56))},{pill:['PAR VAGUES','PENDANT DES HEURES',{col:'#E84C88'}]});
+/* 7a col s'ouvre */
+S(22.75,25.96,(lt,d,T)=>{const cm=10*eo(lt/3.0);return bgMed(T,'#FFEFF5','#FFC7DD')+dilationM(540,820,1.35,T,cm)+G(`translate(540 1370) scale(${f(eb((lt-0.2)/0.3))})`,TX(0,0,Math.round(cm)+' CM',170,'#fff',`stroke="${DK}" stroke-width="14" paint-order="stroke"`))},{pill:['LE COL S’OUVRE','PETIT À PETIT',{col:'#E84C88'}]});
+/* 7b 10 cm bébé */
+S(25.96,27.46,(lt,d,T)=>bgMed(T,'#FFEFF5','#FFC7DD')+dilationM(540,820,1.35,T,10)+G(`translate(540 1370) scale(${f(eb((lt-0.1)/0.3))})`,whiteChip(0,0,'10 CM : LE BÉBÉ PASSE',CORAL,1.0,62)),{pill:['JUSQU’À 10 CM','POUR LE BÉBÉ',{col:'#E84C88'}]});
+/* 8a rang 1 */
+S(27.46,29.76,(lt,d,T)=>rankSlam(1,'CÉPHALÉE EN GRAPPE',lt,T,CORAL),{pill:['PLACE N°1','CÉPHALÉE EN GRAPPE',{col:CORAL}]});
+/* 8b note 9,7 */
+S(29.76,31.5,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+G(`translate(540 860) scale(${f(eb(lt/0.35))})`,scoreCard(0,0,1.45,'9,7',CORAL,eo((lt-0.3)/1.0))),{pill:['CÉPHALÉE EN GRAPPE','9,7 SUR 10',{col:CORAL}]});
+/* 8c très loin devant */
+S(31.5,33.45,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+bars(lt,4,['BILIAIRE','RÉNAL','PANCR.','ACCOUCH.','GRAPPE'],[6.3,6.9,7,7.2,9.7],[TEAL,BLUE,VIO,'#E84C88',CORAL]),{pill:['TRÈS LOIN','DEVANT TOUT LE RESTE',{col:CORAL}]});
+/* 9a autour d'un oeil */
+S(33.45,35.27,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+eyeM(540,830,2.2,T,{red:0.9})+painStar(540,830,2.4,T)+G(`translate(540 1330) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'AUTOUR D’UN ŒIL',CORAL,1.2,64)),{pill:['LA DOULEUR','SE CONCENTRE',{col:CORAL}]});
+/* 9b un seul côté */
+S(35.27,37.07,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+faceM(540,800,2.0,'tired',T,{hair:1})+`<clipPath id="cHalf"><rect x="540" y="400" width="400" height="800"/></clipPath><g clip-path="url(#cHalf)">${C(540,800,300,'rgba(255,94,108,.45)','')}</g>`+painStar(660,740,1.2,T)+G(`translate(540 1330) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'UN SEUL CÔTÉ',CORAL,1.2,64)),{pill:['SUR UN SEUL','CÔTÉ DU VISAGE',{col:CORAL}]});
+/* 9c nerf trijumeau */
+S(37.07,40.4,(lt,d,T)=>bgMed(T,'#FFF8D6','#FFEA8A')+nerveM(540,800,2.0,T,clamp(lt/1.2))+G(`translate(540 1330) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'NERF TRIJUMEAU',GOLDM,1.2,64)),{pill:['LE NERF','TRIJUMEAU',{col:GOLDM}]});
+/* 10 quinze minutes */
+S(40.4,43.63,(lt,d,T)=>{let dd='';const n=60,pp=clamp(lt/1.8);for(let i=0;i<=n*pp;i++){const u=i/n;const y=Math.min(1,u*u*9/(1+u*u*8)*1.1);dd+=(i?' L':'M')+f(160+u*740)+','+f(1220-y*560)}return bgMed(T,'#FFE9E5','#FFB8AE')+R(110,560,860,760,'#fff',40,ST(8,CORAL))+`<path d="${dd}" fill="none" stroke="${CORAL}" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>`+TX(540,1290,'15 MIN',50,DK)+G(`translate(540 1450) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'SANS PRÉVENIR',CORAL,1.2,64))},{pill:['AUCUN SIGNE','MAXIMUM EN 15 MIN',{col:CORAL}]});
+/* 11 oeil nez paupière */
+S(43.63,45.85,(lt,d,T)=>{const t=(x,t0,inner,lab)=>G(`translate(${x} 880) scale(${f(eb((lt-t0)/0.3))})`,R(-155,-250,310,520,'#fff',44,ST(8,CORAL))+inner+TX(0,230,lab,34,CORAL));return bgMed(T,'#FFE9E5','#FFB8AE')+t(190,0.3,eyeM(0,-20,0.55,T,{red:0.4,bags:0})+dropM(0,100,0.35,'#7FD0FF',1),'ŒIL QUI PLEURE')+t(540,0.7,noseM(0,-20,0.85,T),'NEZ QUI COULE')+t(890,1.2,eyeM(0,-20,0.55,T,{lid:0.6,bags:0}),'PAUPIÈRE TOMBE')},{pill:['ŒIL, NEZ,','PAUPIÈRE',{col:CORAL}]});
+/* 12a immobiles */
+S(45.85,49.11,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+G(`translate(${f(540+Math.sin(T*3.4)*160)} 860) rotate(${f(Math.sin(T*3.4)*10)})`,faceM(0,0,1.6,'angry',T,{hair:1,body:1,shirt:'#3B82F6'}))+G(`translate(540 1400) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'IMPOSSIBLE DE RESTER IMMOBILE',CORAL,0.8,52)),{pill:['IMPOSSIBLE','DE RESTER IMMOBILE',{col:CORAL}]});
+/* 12b agitation */
+S(49.11,51.38,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+G(shk(T,10),faceM(540,860,1.9,'dizzy',T,{hair:1,body:1,shirt:'#3B82F6'}))+[0,1,2,3].map(k=>`<path d="M${120+k*260},${520+(k%2)*80} l30,-30 l30,30 l30,-30" stroke="${CORAL}" stroke-width="12" fill="none" stroke-linecap="round" opacity="${f(0.4+0.5*Math.sin(T*10+k))}"/>`).join('')+G(`translate(540 1400) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'AGITATION INTENSE',CORAL,1.15,62)),{pill:['UNE AGITATION','INTENSE',{col:CORAL}]});
+/* 13a 15 min a 3 h */
+S(51.38,53.76,(lt,d,T)=>bgMed(T,'#EEE9FF','#D4C9FF')+R(130,830,820,90,'#fff',45,ST(8,VIO))+R(140,840,f(800*eo(lt/1.6)),70,VIO,35)+TX(190,980,'15 MIN',64,DK)+TX(890,980,'3 H',64,DK)+G(`translate(540 1250) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'UNE CRISE : 15 MIN À 3 H',VIO,0.9,56)),{pill:['UNE CRISE DURE','15 MIN À 3 H',{col:VIO}]});
+/* 13b huit fois */
+S(53.76,56.03,(lt,d,T)=>{let s='';for(let i=0;i<8;i++){const p=eb((lt-0.15*i)/0.3);s+=G(`translate(${180+(i%4)*240} ${i<4?700:960}) scale(${f(p)})`,painStar(0,0,1.0,T))}return bgMed(T,'#FFE9E5','#FFB8AE')+s+G(`translate(540 1330) scale(${f(eb((lt-0.4)/0.3))})`,whiteChip(0,0,'JUSQU’À 8 FOIS PAR JOUR',CORAL,0.95,58))},{pill:['JUSQU’À','8 FOIS PAR JOUR',{col:CORAL}]});
+/* 13c nuit */
+S(56.03,57.47,(lt,d,T)=>NIGHT(T)+stars2(T)+bedM(540,860,1.7,T)+painStar(380,720,1.0,T)+moon(880,430,80)+G(`translate(540 1330) scale(${f(eb((lt-0.2)/0.3))})`,whiteChip(0,0,'SURTOUT LA NUIT',VIO,1.2,64)),{pill:['BEAUCOUP','LA NUIT',{col:VIO}]});
+/* 14 comparaison */
+S(57.47,61.34,(lt,d,T)=>bgMed(T,'#FFE9E5','#FFB8AE')+bars(lt,0,['GRAPPE','ACCOUCH.','BALLE'],[9.7,7.2,6.0],[CORAL,'#E84C88',BLUE])+G(`translate(540 560) scale(${f(eb((lt-1.0)/0.3))})`,whiteChip(0,0,'PIRE QUE LES AUTRES',CORAL,1.0,60)),{pill:['PLUS DOULOUREUSE','QUE LES AUTRES',{col:CORAL}]});
+/* 15 une sur mille */
+S(61.34,64.28,(lt,d,T)=>bgMed(T,'#E8F0FF','#C3D5FF')+crowd(lt)+G(`translate(540 1180) scale(${f(eb((lt-0.3)/0.35))})`,TX(0,0,'1 / 1000',200,'#fff',`stroke="${DK}" stroke-width="16" paint-order="stroke"`))+G(`translate(540 1360) scale(${f(eb((lt-0.6)/0.3))})`,whiteChip(0,0,'UNE PERSONNE SUR MILLE',BLUE,1.0,60)),{pill:['UNE MALADIE','TRÈS RARE',{col:BLUE}]});
+/* 16a bonne nouvelle */
+S(64.28,66.36,(lt,d,T)=>bgMed(T,'#EAFBE0','#C6EBAE')+checkBadge(540,780,2.2*eb(lt/0.4))+G(`translate(540 1250) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'DES TRAITEMENTS EXISTENT',LEAF,0.95,60)),{pill:['LA BONNE','NOUVELLE',{col:LEAF}]});
+/* 16b oxygène */
+S(66.36,68.1,(lt,d,T)=>bgMed(T,'#EAFBE0','#C6EBAE')+faceM(380,820,1.5,'happy',T,{hair:1,body:1,shirt:'#fff'})+maskM(380,880,1.5)+tankM(850,860,1.1)+`<path d="M420,990 C560,1100 720,1000 800,960" stroke="${DK}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M420,990 C560,1100 720,1000 800,960" stroke="#9AE6E0" stroke-width="12" fill="none" stroke-linecap="round"/>`+G(`translate(540 1400) scale(${f(eb((lt-0.2)/0.3))})`,whiteChip(0,0,'OXYGÈNE PUR AU MASQUE',LEAF,1.0,60)),{pill:['L’OXYGÈNE PUR','AU MASQUE',{col:LEAF}]});
+/* 17 consulte */
+S(68.1,70.71,(lt,d,T)=>bgMed(T,'#E8F0FF','#C3D5FF')+hospital(540,620,1.1)+faceM(540,1050,1.2,'happy',T,{hair:1,body:1,shirt:'#fff'})+G(`translate(470 1250)`,R(-40,-12,80,24,CORAL,6)+R(-12,-40,24,80,CORAL,6))+G(`translate(540 1470) scale(${f(eb((lt-0.3)/0.3))})`,whiteChip(0,0,'CONSULTE UN MÉDECIN',BLUE,1.1,62)),{pill:['DOULEURS VIOLENTES','CONSULTE UN MÉDECIN',{col:BLUE}]});
+/* 18 CTA */
+S(70.71,73.874,(lt,d,T)=>bgMed(T,'#EEE9FF','#D4C9FF')+bubbleS(540,760,900,620,-200,'#fff')+[[-330,'g'],[-165,'k'],[0,'p'],[165,'u'],[330,'h']].map((a,i)=>G(`translate(${f(540+a[0])} 720) scale(${f(eb((lt-0.15*i)/0.3))})`,a[1]==='g'?gallbladderM(0,0,0.28,T,0):a[1]==='k'?kidney(0,0,0.6):a[1]==='p'?pancreasM(0,0,0.28,T,0):a[1]==='u'?uterusM(0,0,0.27,T,0):C(0,0,60,'#FFD9A8',ST(7))+painStar(0,0,0.7,T))).join('')+TX(540,980,'LAQUELLE TE SURPREND ?',50,DK)+G(`translate(540 1330)`,[0,1,2].map(k=>G(`translate(${(k-1)*190} 0) scale(${f(eb((lt-0.8-k*0.25)/0.3))})`,C(0,0,70,k===1?CORAL:'#fff',ST(8))+(k===1?`<path d="M0,26 C-48,-8 -34,-46 0,-22 C34,-46 48,-8 0,26Z" fill="#fff"/>`:TX(0,22,k===0?'?':'…',k===0?80:70,DK)))).join('')),{pill:['À TOI','DE JOUER !']});

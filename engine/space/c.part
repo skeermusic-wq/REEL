@@ -1,0 +1,2 @@
+const CH=[];
+function D(t0,t1,parts){const tot=parts.reduce((a,p)=>a+p[1],0);let t=t0;parts.forEach(p=>{const d=(t1-t0)*p[1]/tot;CH.push([t,t+d,p[0]]);t+=d})}

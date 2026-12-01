@@ -1,0 +1,53 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+svg{display:block}
+text{font-family:'Montserrat','Poppins','DejaVu Sans',sans-serif}
+</style></head>
+<body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+const W=1080,H=1920,INK='#0B0F1E',GOLD='#FFC93C',CY='#4CC9FF',RED='#E8322C',GREEN='#6CFF9E',ORG='#FF9A3C';
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const ei=x=>Math.pow(clamp(x),2.2);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const rnd=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+const f=n=>Math.round(n*10)/10;
+const ST=(w=8,c=INK)=>`stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+const R=(x,y,w,h,fill,r=0,ex='')=>`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" rx="${r}" fill="${fill}" ${ex}/>`;
+const C=(x,y,r,fill,ex='')=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(Math.max(0,r))}" fill="${fill}" ${ex}/>`;
+const G=(tr,inner,ex='')=>`<g transform="${tr}" ${ex}>${inner}</g>`;
+const TX=(x,y,txt,size,fill,ex='')=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="900" fill="${fill}" text-anchor="middle" ${ex}>${txt}</text>`;
+const GLOWTX=(x,y,txt,size,fill,glow)=>TX(x,y,txt,size,glow,'filter="url(#b16)" opacity=".9"')+TX(x,y,txt,size,fill);
+const bg=c=>R(0,0,W,H,c);
+const FLASH=a=>R(0,0,W,H,'#fff',0,`opacity="${f(Math.max(0,a))}"`);
+const spark=(x,y,r,col='#fff',rot=0)=>`<path transform="translate(${f(x)} ${f(y)}) rotate(${f(rot)})" d="M0,${f(-r)} Q0,0 ${f(r)},0 Q0,0 0,${f(r)} Q0,0 ${f(-r)},0 Q0,0 0,${f(-r)}Z" fill="${col}"/>`;
+const DEFS=`<defs>
+<linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFDDBC"/><stop offset=".5" stop-color="#F3C9A3"/><stop offset="1" stop-color="#C58C63"/></linearGradient>
+<linearGradient id="gShirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8DBBFF"/><stop offset="1" stop-color="#3A68C9"/></linearGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A6B"/><stop offset=".5" stop-color="#E8322C"/><stop offset="1" stop-color="#7E0F0C"/></linearGradient>
+<linearGradient id="gGlass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA8D8"/><stop offset="1" stop-color="#1B2C4B"/></linearGradient>
+<radialGradient id="gGlow"><stop offset="0" stop-color="#4CC9FF" stop-opacity=".9"/><stop offset="1" stop-color="#4CC9FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="gGold"><stop offset="0" stop-color="#FFC93C" stop-opacity=".85"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gRedG"><stop offset="0" stop-color="#FF3B30" stop-opacity=".8"/><stop offset="1" stop-color="#FF3B30" stop-opacity="0"/></radialGradient>
+<radialGradient id="gVig" cx=".5" cy=".5" r=".78"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></radialGradient>
+<filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="b16" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<radialGradient id="gSunD" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#FFF6B0"/><stop offset=".5" stop-color="#FFC93C"/><stop offset="1" stop-color="#FF8A1F"/></radialGradient><radialGradient id="gOc" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#6FD3FF"/><stop offset="1" stop-color="#1F57C8"/></radialGradient><radialGradient id="gShade" cx=".35" cy=".3" r=".85"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient><radialGradient id="gHeat"><stop offset="0" stop-color="#FF8A1F" stop-opacity=".9"/><stop offset="1" stop-color="#FF3B30" stop-opacity="0"/></radialGradient><clipPath id="cT"><circle r="150"/></clipPath><clipPath id="cE"><circle r="100"/></clipPath><clipPath id="cM"><circle cx="540" cy="900" r="430"/></clipPath></defs>`;
+
+/* ---------- briques génériques ---------- */
+function pill(txt,sub,lt,o={}){if(lt<0.12)return '';const col=o.col||GOLD,x=o.x??540,y=o.y??250;const w=Math.max(txt.length*40,(sub||'').length*24)+110;const p=eb((lt-0.12)/0.3);return G(`translate(${x} ${y}) scale(${f(p)})`,R(-w/2,-78,w,156,'rgba(12,14,26,.93)',30,`stroke="${col}" stroke-width="8"`)+TX(0,-4,txt,54,'#fff')+TX(0,54,sub,30,col))}
+function stars(T,n=90,sp=0.6,cx=540,cy=900){let s='';for(let k=0;k<n;k++){const a=rnd(k)*Math.PI*2;const q=((rnd(k+50)+T*sp*(0.5+rnd(k+9)))%1);const r1=Math.pow(q,2.4)*1500,r0=Math.pow(Math.max(0,q-0.05),2.4)*1500;s+=`<line x1="${f(cx+Math.cos(a)*r0)}" y1="${f(cy+Math.sin(a)*r0)}" x2="${f(cx+Math.cos(a)*r1)}" y2="${f(cy+Math.sin(a)*r1)}" stroke="#fff" stroke-width="${f(1+q*5)}" stroke-linecap="round" opacity="${f(0.25+q*0.75)}"/>`}return s}
+function burst(T,cx,cy,col,n=16,sp=0.35){let s='';for(let i=0;i<n;i++){const a=i*2*Math.PI/n+T*sp,b=a+Math.PI/n;s+=`<polygon points="${cx},${cy} ${f(cx+2600*Math.cos(a))},${f(cy+2600*Math.sin(a))} ${f(cx+2600*Math.cos(b))},${f(cy+2600*Math.sin(b))}" fill="${col}"/>`}return s}
+const grid=(c='#16315F')=>{let s='';for(let i=0;i<=W;i+=60)s+=`<line x1="${i}" y1="0" x2="${i}" y2="${H}" stroke="${c}" stroke-width="2" opacity=".5"/>`;for(let j=0;j<=H;j+=60)s+=`<line x1="0" y1="${j}" x2="${W}" y2="${j}" stroke="${c}" stroke-width="2" opacity=".5"/>`;return s};
+function arrowDown(x,y,len,col=CY,w=34){return `<g opacity=".95"><line x1="${x}" y1="${y}" x2="${x}" y2="${y+len}" stroke="${col}" stroke-width="${w}" stroke-linecap="round" filter="url(#b8)"/><line x1="${x}" y1="${y}" x2="${x}" y2="${y+len}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><polygon points="${x-w*1.2},${y+len-8} ${x+w*1.2},${y+len-8} ${x},${y+len+w*1.5}" fill="${col}"/></g>`}
+function gauge(cx,cy,r,v,max,red=0){const deg=-90+180*clamp(v/max);let tk='';for(let k=0;k<=12;k++){const a=-90+k*15;tk+=`<line x1="0" y1="${-r+10}" x2="0" y2="${-r+(k%3?34:56)}" transform="translate(${cx} ${cy}) rotate(${a})" stroke="#fff" stroke-width="${k%3?6:10}" stroke-linecap="round"/>`}const arc=Math.PI*r;return `<path d="M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}" fill="none" stroke="#1B2442" stroke-width="64" stroke-linecap="round"/>`+(red?`<path d="M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}" fill="none" stroke="${RED}" stroke-width="64" stroke-dasharray="0 ${f(arc*(1-red))} ${f(arc*red)}" opacity=".85"/>`:'')+`<path d="M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}" fill="none" stroke="${CY}" stroke-width="64" stroke-linecap="round" stroke-dasharray="${f(arc*clamp(v/max))} 9999" filter="url(#b8)" opacity=".7"/><path d="M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}" fill="none" stroke="${CY}" stroke-width="40" stroke-linecap="round" stroke-dasharray="${f(arc*clamp(v/max))} 9999"/>`+tk+G(`translate(${cx} ${cy}) rotate(${f(deg)})`,`<line x1="0" y1="0" x2="0" y2="${-r+30}" stroke="#fff" stroke-width="16" stroke-linecap="round"/>`)+C(cx,cy,30,'#fff')}
+function weightIcon(x,y,txt,s=1,col='#8895B5'){return G(`translate(${f(x)} ${f(y)}) scale(${f(s)})`,`<path d="M-70,-60 C-70,-150 70,-150 70,-60" fill="none" ${ST(22)}/><path d="M-70,-60 C-70,-150 70,-150 70,-60" fill="none" stroke="${col}" stroke-width="10" stroke-linecap="round"/><path d="M-150,150 L-100,-60 L100,-60 L150,150 Z" fill="${col}" ${ST(10)}/><path d="M-100,-40 L-130,100" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".4"/>`+TX(0,96,txt,88,'#fff'))}
+function handIcon(x,y,s,col='#fff'){return G(`translate(${x} ${y}) scale(${s})`,`<path d="M-60,40 L-70,-40 Q-70,-60 -50,-60 Q-35,-60 -35,-40 L-35,-110 Q-35,-135 -15,-135 Q5,-135 5,-110 L5,-120 Q5,-145 25,-145 Q45,-145 45,-120 L45,-100 Q45,-120 65,-120 Q85,-120 85,-100 L85,10 Q85,100 10,100 L-10,100 Q-50,95 -60,40Z" fill="${col}" ${ST(8)}/>`)}
+function chip(x,y,txt,col,sc=1,fs=44){const w=txt.length*fs*0.78+70;return G(`translate(${x} ${y}) scale(${f(sc)})`,R(-w/2,-fs*0.95,w,fs*1.9,'rgba(12,14,26,.92)',28,`stroke="${col}" stroke-width="7"`)+TX(0,fs*0.36,txt,fs,col))}
+

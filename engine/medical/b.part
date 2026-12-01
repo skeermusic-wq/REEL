@@ -1,0 +1,2 @@
+const SC=[];const S=(t0,t1,fn,m={})=>SC.push({t0,t1,fn,m});
+const shk=(T,a)=>`translate(${f(Math.sin(T*90)*a)} ${f(Math.cos(T*77)*a)})`;

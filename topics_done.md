@@ -1,0 +1,16 @@
+# Sujets déjà faits (ne pas répéter)
+## automotive.stark (science, espace, auto)
+- Et si le Soleil disparaissait ?
+- Et si la Terre s'arrêtait de tourner ?
+- Et si la Lune disparaissait ?
+- Et si tu mettais du diesel dans une voiture essence ?
+- Et si tu partais sur la Lune en voiture ?
+- Et si on construisait une route jusqu'à la Lune ?
+- Et si une F1 roulait au plafond ?
+- Et si tu sortais la main à 300 km/h ?
+## corpuscience (santé, corps humain, médecine)
+- Et si tu restais éveillé 11 jours ?
+- Et si tu ne mangeais que des pâtes ?
+- Top 5 des pires douleurs (parties 1 et 2)
+- 5 aliments dangereux
+- Et si tu arrêtais de te brosser les dents ?

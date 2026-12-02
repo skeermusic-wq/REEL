@@ -9,6 +9,7 @@
 - Et si une F1 roulait au plafond ?
 - Et si tu sortais la main à 300 km/h ?
 - Et si tu sautais dans un trou qui traverse la Terre ?
+- Et si tu partais au Soleil en voiture ?
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

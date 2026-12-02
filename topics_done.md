@@ -8,6 +8,7 @@
 - Et si on construisait une route jusqu'à la Lune ?
 - Et si une F1 roulait au plafond ?
 - Et si tu sortais la main à 300 km/h ?
+- Et si tu sautais dans un trou qui traverse la Terre ?
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

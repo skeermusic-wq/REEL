@@ -19,3 +19,4 @@
 - Et si tu arrêtais de te brosser les dents ?
 - Et si tu retenais un éternuement ?
 - Et si tu avalais ton chewing-gum ?
+- Et si tes doigts fripés étaient un ordre de ton cerveau ?

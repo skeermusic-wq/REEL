@@ -16,3 +16,4 @@
 - 5 aliments dangereux
 - Et si tu arrêtais de te brosser les dents ?
 - Et si tu retenais un éternuement ?
+- Et si tu avalais ton chewing-gum ?

@@ -21,3 +21,4 @@
 - Et si tu retenais un éternuement ?
 - Et si tu avalais ton chewing-gum ?
 - Et si tes doigts fripés étaient un ordre de ton cerveau ?
+- Et si tu passais plus d'une heure par jour dans le noir ? (clignement)

@@ -11,6 +11,7 @@
 - Et si tu sautais dans un trou qui traverse la Terre ?
 - Et si tu partais au Soleil en voiture ?
 - Et si tu enlevais ton casque dans l'espace ?
+- Et si tu pleurais dans l'espace ?
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

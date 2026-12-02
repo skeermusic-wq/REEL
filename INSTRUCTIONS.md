@@ -39,12 +39,22 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
 9. Mux : `ffmpeg -y -framerate 30 -i frames/f_%04d.jpg -i voice.mp3 -i sfx.wav -filter_complex "[1:a][2:a]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v libx264 -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -t <durée> out.mp4`.
 10. Contrôler quelques images de la vidéo finale.
 
-## 5. Publication (Windsor)
+## 5. Publication (Windsor : Instagram, YouTube Shorts, TikTok)
 - Copier out.mp4 dans le dépôt cloné sous `videos/<slug>.mp4`, commit, push sur `main`.
 - URL publique : `https://raw.githubusercontent.com/skeermusic-wq/REEL/main/videos/<slug>.mp4` (respecter la casse REEL).
 - Windsor `execute_action` : connector `instagram`, action `create_video_post`, account = id du compte, params `{"video_url": <URL>, "caption": "<première phrase du script>\n\n#tag1 #tag2 #tag3 #tag4"}`. Maximum 4 hashtags pertinents. Publier uniquement si la vidéo a été vérifiée.
-- Ensuite supprimer le fichier du dépôt (commit + push). Ne pas supprimer la publication.
+- Puis, avec la MÊME URL et pendant que la vidéo est encore dans le dépôt, publier aussi sur YouTube Shorts et TikTok, uniquement sur les comptes du même thème :
+
+  | Compte | YouTube (connector `youtube`, account) | TikTok (connector `tiktok_organic`, account) |
+  |---|---|---|
+  | corpuscience | `143787` (chaîne Corpusience) | `_000MklNdzZyAMuxBAgRznMpr5tDNB3OYOYz` (Corpuscience) |
+  | automotive.stark | `143783` (chaîne Achka) | `_000oLiU7f6clRuhei5gOgIhVEcQu7_Idz64` (Skrzi.fs) |
+
+  - YouTube : action `upload_video`, params `{"video_url": <URL>, "title": "<première phrase du script> #Shorts" (100 caractères max), "description": "<première phrase>\n\n#Shorts #tag1 #tag2 #tag3", "tags": [...], "category_id": "28", "made_for_kids": false, "privacy_status": "public"}`.
+  - TikTok : action `create_video_post`, params `{"video_url": <URL>, "caption": <même légende qu'Instagram>}`.
+  - Une seule tentative par plateforme. Si YouTube ou TikTok échoue, ne pas bloquer le reste : noter l'erreur exacte dans le compte rendu. Ne jamais publier sur un compte de l'autre thème.
+- Ensuite supprimer le fichier du dépôt (commit + push). Ne pas supprimer les publications.
 - Ajouter le sujet dans `topics_done.md` (commit + push).
 
 ## 6. Compte rendu
-Envoyer la vidéo avec SendUserFile, puis SendUserMessage : titre, script, légende publiée, compte, id de publication. En cas d'échec à une étape, ne rien publier, envoyer ce qui a été produit (script, audio, vidéo) et dire clairement ce qui a échoué. Une relecture humaine suit chaque publication.
+Envoyer la vidéo avec SendUserFile, puis SendUserMessage : titre, script, légende publiée, compte, id de publication Instagram, lien YouTube, résultat TikTok. En cas d'échec à une étape, ne rien publier, envoyer ce qui a été produit (script, audio, vidéo) et dire clairement ce qui a échoué. Une relecture humaine suit chaque publication.

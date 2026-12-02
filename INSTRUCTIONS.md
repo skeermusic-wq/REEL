@@ -51,6 +51,7 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
   | automotive.stark | `143783` (chaîne Achka) | `_000oLiU7f6clRuhei5gOgIhVEcQu7_Idz64` (Skrzi.fs) |
 
   - YouTube : action `upload_video`, params `{"video_url": <URL>, "title": "<première phrase du script> #Shorts" (100 caractères max), "description": "<première phrase>\n\n#Shorts #tag1 #tag2 #tag3", "tags": [...], "category_id": "28", "made_for_kids": false, "privacy_status": "public"}`.
+  - YouTube = UNIQUEMENT des Shorts, jamais de vidéo 16/9. Avant l'envoi, vérifier avec ffprobe que out.mp4 fait 1080x1920 (9:16, vertical) et dure moins de 180 s ; sinon ne pas publier sur YouTube et le signaler. Dans le compte rendu, donner le lien au format `https://www.youtube.com/shorts/<video_id>` (pas `watch?v=`). Le format long n'est fait que si le créateur le demande explicitement.
   - TikTok : action `create_video_post`, params `{"video_url": <URL>, "caption": <même légende qu'Instagram>}`.
   - Une seule tentative par plateforme. Si YouTube ou TikTok échoue, ne pas bloquer le reste : noter l'erreur exacte dans le compte rendu. Ne jamais publier sur un compte de l'autre thème.
 - Ensuite supprimer le fichier du dépôt (commit + push). Ne pas supprimer les publications.

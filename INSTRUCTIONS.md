@@ -40,10 +40,16 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
 10. Contrôler quelques images de la vidéo finale.
 
 ## 5. Publication (Windsor : Instagram, YouTube Shorts, TikTok)
+**Règle du stock (anti-spam) : au maximum UNE publication par plateforme et par exécution, jamais de rafale, y compris pendant les tests.** Les vidéos terminées sont gardées dans `stock.md`.
+- Après le push de la vidéo du jour, faire `git rev-parse HEAD` et ajouter une ligne dans `stock.md` (compte, URL `https://raw.githubusercontent.com/skeermusic-wq/REEL/<sha>/videos/<slug>.mp4`, légende, statuts `non`).
+- Pour CHAQUE plateforme (instagram, youtube, tiktok), publier la vidéo la plus ancienne du stock du MÊME compte dont le statut est `non` sur cette plateforme (ce peut être la vidéo du jour), avec son URL et sa légende du stock. Une seule par plateforme.
+- Mettre le statut à `oui` seulement si la publication a réussi ; en cas d'échec, laisser `non` (elle sera reprise plus tard). Commit + push de `stock.md` (en cas de conflit : `git pull --rebase` puis push).
+- Les publications ci-dessous décrivent comment publier sur chaque plateforme ; « URL » désigne l'URL de la vidéo choisie dans le stock.
+
 - Copier out.mp4 dans le dépôt cloné sous `videos/<slug>.mp4`, commit, push sur `main`.
 - URL publique : `https://raw.githubusercontent.com/skeermusic-wq/REEL/main/videos/<slug>.mp4` (respecter la casse REEL).
 - Windsor `execute_action` : connector `instagram`, action `create_video_post`, account = id du compte, params `{"video_url": <URL>, "caption": "<première phrase du script>\n\n#tag1 #tag2 #tag3 #tag4"}`. Maximum 4 hashtags pertinents. Publier uniquement si la vidéo a été vérifiée.
-- Puis, avec la MÊME URL et pendant que la vidéo est encore dans le dépôt, publier aussi sur YouTube Shorts et TikTok, uniquement sur les comptes du même thème :
+- Puis publier aussi sur YouTube Shorts et TikTok (vidéo choisie selon la règle du stock), uniquement sur les comptes du même thème :
 
   | Compte | YouTube (connector `youtube`, account) | TikTok (connector `tiktok_organic`, account) |
   |---|---|---|

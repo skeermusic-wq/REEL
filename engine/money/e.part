@@ -24,7 +24,7 @@ function trans(i,lt,T){const p=clamp(lt/TRD),e=eo(p),pv=SC[i-1],pvd=pv.t1-pv.t0;
 function frame(T){_uid=0;PP={dith:0,pix:1,rgb:0,bloom:0.6,jit:0};let i=SC.findIndex(s=>T>=s.t0&&T<s.t1);if(i<0)i=T<SC[0].t0?0:SC.length-1;const s=SC[i],m=s.m||{};const lt=T-s.t0;
  let out=(i>0&&lt<TRD&&!m.cut)?trans(i,lt,T):layer(i,lt,T);if(m.post)Object.assign(PP,m.post);
  /* fuite de lumière douce et permanente (effet pellicule discret) */
- const lk=leak(T,lerp(1000,800,(Math.sin(T*0.4)+1)/2),lerp(150,420,(Math.cos(T*0.33)+1)/2),0.9,(Math.floor(T/7)%2)?'O':'M',0.16+0.08*Math.sin(T*1.3));
+ const lk=leak(T,lerp(1000,800,(Math.sin(T*0.4)+1)/2),lerp(150,420,(Math.cos(T*0.33)+1)/2),0.9,(Math.floor(T/7)%2)?'O':'1',0.16+0.08*Math.sin(T*1.3));
  return defs(T)+out+lk+R(0,0,W,H,'url(#vig)')+caption(T)}
 function draw(T){document.getElementById('s').innerHTML=frame(T);return JSON.stringify(PP)}
 async function fontsReady(){for(const ff of ["40px Anton","40px VT","bold 40px Mono","40px Serif","italic 40px Serif","800 40px Tight","500 40px Tight","italic 800 40px Tight"])await document.fonts.load(ff);await document.fonts.ready;return 'ok'}

@@ -1,0 +1,5 @@
+
+/* =================== SCÈNES =================== */
+const SC=[];const S=(t0,t1,fn,m={})=>SC.push({t0,t1,fn,m});
+/* mots à surligner en vert dans les sous-titres (complétés dans s.part) */
+let HL=[];

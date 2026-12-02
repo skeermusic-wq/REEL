@@ -1,0 +1,110 @@
+
+/* =================== MODÈLES DE SCÈNES ===================
+   Chaque modèle renvoie une fonction (lt,d,T)=>svg à passer à S(t0,t1,MODELE(...),{options}).
+   lt = temps local, d = durée de la scène, T = temps global.
+   Zone interdite : y 1520-1720 (sous-titres). Garder le contenu entre y 260 et 1480.
+   Une scène toutes les 1 à 1,5 s. Varier les modèles, ne jamais enchaîner deux fois le même.
+*/
+const pop=(lt,del=0,dur=0.28)=>eb((lt-del)/dur);
+const inn=(lt,del=0,dur=0.25)=>eo((lt-del)/dur);
+function echo(word,fs,col,lt){let s='';for(let k=3;k>=1;k--){const p=eo((lt-0.05)/0.45),off=(1-p)*k*60+k*10*(1-p*0.6);s+=T_(-off,-off*0.5+fs*0.36,word,fs,'none',{fam:'anton',w:400,ls:2,ex:`stroke="${col}" stroke-width="3" opacity="${f((0.5-k*0.12)*100)/100}"`})}return s}
+
+/* KW : petite ligne + gros mot-clé condensé, avec écho en contour qui se resserre */
+function KW(small,big,o={}){return (lt,d,T)=>{const col=o.col||BLU;let s=o.light?paperBG(T):bgDark(T,{glow:o.glow||(col===PH?'G':col===RED?'R':'B')});
+ if(o.line!==false)s+=ticker(T,o.seed||1,ORG,inn(lt,0,0.9),o.ly||1250,220,9,o.light?1:0.85);
+ const fsB=fit(big,o.size||260,900,'anton'),y=o.y||900;
+ for(let k=0;k<5;k++){const yy=y-fsB*0.2+k*fsB*0.12,x1=lerp(-100,1300,inn(lt,0.05+k*0.03,0.35));s+=L(x1-500,yy,x1,yy,col,3,`opacity="${f(0.5*(1-inn(lt,0.3,0.3)))}"`)}
+ const ps=inn(lt,0,0.3);s+=OP(ps,T_(540+(1-ps)*-60,y-fsB*0.75,small,fit(small,72,900),o.light?INK:'#fff',{w:500,ls:-2}));
+ const pb=clamp((lt-0.06)/0.2),sc=lerp(1.3,1,eo(pb))+lt*0.03;
+ s+=`<g transform="translate(540 ${y}) scale(${f(sc*100)/100}) skewX(-9)">`+echo(big,fsB,col,lt)+OP(pb,T_(0,fsB*0.36,big,fsB,col,{fam:'anton',w:400,ls:2}))+`</g>`;
+ if(o.flare!==false)s+=flare(o.fx??(lt*400+100),o.fy??(y+fsB*0.45),T,o.fc||'O',1,o.light?0.5:0.9);
+ return s}}
+
+/* LED : objet lumineux sur panneau à points (diamond, ring, coin, bill, bar, globe, vault, arrow, text) */
+function LED(shape,o={}){return (lt,d,T)=>{const col=o.col||PH;let s=bgDark(T,{tint:'#05090A',glow:o.gl||'G',ga:0.3,grid:false});
+ s+=led(540,o.y||860,shape,T,Object.assign({cols:36,rev:clamp(lt/(o.revT||0.45)),col},o));
+ if(o.top)s+=OP(inn(lt,0.1),T_(540,330,o.top,fit(o.top,64,900,'vt'),col,{fam:'vt',ls:4}));
+ if(o.label)s+=OP(inn(lt,0.25),label(540,o.lby||1400,o.label,col,46));
+ return s}}
+
+/* AD : objet chrome sur grille néon + titre condensé */
+function AD(obj,title,sub,o={}){return (lt,d,T)=>{let s=bg('#030405')+stars(T,50)+gridFloor(T,o.grid||BLU2,o.hz||1120,0.6);
+ const bob=Math.sin(T*2.2)*16,p=eb(lt/0.4);
+ if(obj==='diamond')s+=chromeDiamond(540,680+bob,0.95*p,T);
+ else if(typeof obj==='function')s+=obj(lt,T,p);
+ else s+=G(`translate(0 ${f(bob)})`,chromeText(540,800,obj,fit(obj,o.size||300,940,'anton')*p,{grad:o.grad}));
+ s+=adTitle(o.ty||1290,title,sub,T,lt-0.15);
+ if(o.flare!==false)s+=flare(o.fx??(200+lt*500),o.fy??560,T,o.fc||'B',0.9,0.8);
+ return s}}
+
+/* PRICE : prix géant en compteur à rouleaux */
+function PRICE(val,unit='€',o={}){return (lt,d,T)=>{const col=o.col||PH;let s=bgDark(T,{tint:col===RED?'#14040A':'#04110A',glow:col===RED?'R':'G',ga:0.45});
+ s+=ticker(T,o.seed||5,col,inn(lt,0,1),1330,160,6,0.5);
+ if(o.top)s+=OP(inn(lt),label(540,560,o.top,col,46));
+ s+=bigPrice(540,o.y||1000,val,unit,clamp(lt/(o.rollT||0.9)),{col,fs:o.fs});
+ if(o.sub)s+=OP(inn(lt,0.35),T_(540,1180,o.sub,fit(o.sub,56,900),'#fff',{w:500}));
+ if(o.flare!==false)s+=flare(lt*500+150,(o.y||1000)-120,T,col===RED?'O':'G',0.9,0.8);
+ return s}}
+
+/* FLAP : tableau à palettes, chaque mot sur une ligne, les lettres basculent */
+function FLAP(words,o={}){return (lt,d,T)=>{let s=bgDark(T,{tint:'#08090B',glow:o.glow||'O',ga:0.35,grid:false});
+ const mx=Math.max(...words.map(w=>w.length)),tw=Math.min(o.tile||120,(940-(mx-1)*12)/mx),th=tw*1.45,gap=th*0.22;const n=words.length,y0=(o.y||880)-(n-1)*(th+gap)/2;
+ const span=(o.span||0.55)*d;words.forEach((w,i)=>{const at=i*span/Math.max(1,n);s+=flapWord(540,y0+i*(th+gap),w.toUpperCase(),tw,th,lt-at,{ink:(o.acc&&o.acc.includes(i))?(o.ac||ORG):'#F2F2F2'})});
+ s+=R(540-(mx*tw+(mx-1)*tw*0.1)/2-30,y0-th/2-30,(mx*tw+(mx-1)*tw*0.1)+60,n*(th+gap)-gap+60,'none',18,'stroke="#fff" stroke-opacity=".12" stroke-width="3"');
+ if(o.top)s+=OP(inn(lt),T_(540,y0-th/2-80,o.top,fit(o.top,60,900),'#fff',{w:500}));
+ return s}}
+
+/* CHART : courbe boursière qui se dessine */
+function CHART(pts,o={}){return (lt,d,T)=>{const col=o.col||PH;let s=bgDark(T,{tint:'#05080A',glow:col===RED?'R':'G',ga:0.3,grid:false});
+ if(o.top)s+=OP(inn(lt),T_(540,380,o.top,fit(o.top,66,920,'vt'),col,{fam:'vt',ls:3}));
+ s+=chart(120,520,840,700,pts,clamp(lt/(o.drawT||Math.min(d*0.85,1.1))),{col,area:col===RED?'areaR':'areaG',tag:o.tag,labels:o.labels,min:o.min,max:o.max});
+ return s}}
+
+/* RECEIPT : ticket de caisse qui s'imprime (lignes [gauche, droite]) */
+function RECEIPT(rows,o={}){return (lt,d,T)=>{let s=bgDark(T,{tint:'#0A0806',glow:'O',ga:0.4,grid:false});
+ const hh=150+rows.length*(o.lh||92)+(o.total?150:40);s+=G(`rotate(${o.rot??-3} 540 880)`,receipt(540,o.y||(860-hh/2),o.w||880,rows,lt,o));return s}}
+
+/* CARDS : fond crème, cartes néo-brutalistes qui tombent + courbe orange */
+function CARDS(cards,o={}){return (lt,d,T)=>{let s=paperBG(T)+ticker(T,o.seed||3,ORG,inn(lt,0,0.8),o.ly||1300,200,10);
+ if(o.title)s+=OP(inn(lt),G(`translate(540 ${o.ty||460}) skewX(-8)`,T_(0,0,o.title,fit(o.title,110,940,'anton'),INK,{fam:'anton',w:400})));
+ cards.forEach((c,i)=>{s+=card(c.x??540,c.y??(760+i*210),c.txt,lt-(c.at??i*0.25),{sh:c.sh||[ORG,BLU,PH][i%3],rot:c.rot??(i%2?2:-2),fs:c.fs})});
+ return s}}
+
+/* LOGO : nom du compte avec traînée arc-en-ciel */
+function LOGO(lines,o={}){return (lt,d,T)=>{let s=bg('#020203')+`<ellipse cx="540" cy="900" rx="700" ry="520" fill="url(#glW)" opacity=".22"/>`+stars(T,40);
+ s+=rlogo(540,o.y||860,lines,o.s||1,lt);if(o.sub)s+=OP(inn(lt,0.35),T_(540,o.sy||1330,o.sub,fit(o.sub,52,900,'vt'),'#fff',{fam:'vt',ls:3}));return s}}
+
+/* STAMP : mot géant glitch RGB qui tremble */
+function STAMP(word,o={}){return (lt,d,T)=>{const col=o.col||'#fff';let s=o.flood?bgFlood(T,o.flood):bgDark(T,{glow:o.glow||'R',ga:0.5});
+ const p=clamp(lt/0.12),sc=lerp(2.2,1,eo5(p));const fs=fit(word,o.size||260,900,'anton');
+ s+=G(`translate(540 ${o.y||960}) scale(${f(sc*100)/100}) translate(-540 ${-(o.y||960)})`,gword(540,(o.y||960)+fs*0.36,word,fs,col,T,lt<0.3?2:0.6));
+ if(o.sub)s+=OP(inn(lt,0.2),T_(540,(o.y||960)+fs*0.36+110,o.sub,fit(o.sub,58,900),'#fff',{w:500}));
+ if(o.flare!==false)s+=flare(lt*600,(o.y||960)-fs*0.5,T,'O',1,0.9);return s}}
+
+/* RATIO : grille de sprites pixel, n allumés sur total (ex. 1 bague sur 10) */
+function RATIO(lit,total,spr='ring',o={}){return (lt,d,T)=>{const col=o.col||PH;let s=bgDark(T,{tint:'#05070A',glow:'G',ga:0.3});
+ const per=o.per||5,px=o.px||19,gx=o.gx||178,gy=o.gy||220,rows=Math.ceil(total/per);const x0=540-(per-1)*gx/2,y0=(o.y||900)-(rows-1)*gy/2;
+ const nLit=Math.round(lerp(o.from??0,lit,clamp((lt-0.15)/(o.litT||0.6))));
+ for(let i=0;i<total;i++){const p=pop(lt,i*0.03,0.2);if(p<=0.01)continue;const on=i<nLit;s+=G(`translate(${f(x0+(i%per)*gx)} ${f(y0+Math.floor(i/per)*gy)}) scale(${f(p)})`,(on?C(0,0,90,'url(#glG)'):'')+sprite(0,0,spr,px,on?col:'#2A3330',on?mix(col,'#fff',0.6):'#161B19'))}
+ const big=o.big||`${lit} / ${total}`;s+=OP(inn(lt,0.1),T_(540,o.ty||450,big,fit(big,170,900,'anton'),col,{fam:'anton',w:400}));
+ if(o.sub)s+=OP(inn(lt,0.3),T_(540,(o.ty||450)+80,o.sub,fit(o.sub,50,900,'vt'),'#fff',{fam:'vt',ls:2}));return s}}
+
+/* YEAR : année géante qui défile au compteur, sur grille ou fond plein */
+function YEAR(yr,o={}){return (lt,d,T)=>{let s=o.flood?bgFlood(T,o.flood):bg('#030405')+stars(T,40)+gridFloor(T,o.grid||BLU2,1180,0.55);
+ const fs=o.size||330;s+=G(`translate(540 ${o.y||900}) skewX(-8)`,OP(0.5,`<g filter="url(#b16)">${odo(0,0,String(yr),fs,o.glow||BLU,clamp(lt/0.7))}</g>`)+odo(0,0,String(yr),fs,o.col||'#fff',clamp(lt/0.7)));
+ if(o.top)s+=OP(inn(lt),T_(540,(o.y||900)-fs*0.95,o.top,fit(o.top,60,900),'#fff',{w:500}));
+ if(o.sub)s+=OP(inn(lt,0.3),label(540,(o.y||900)+150,o.sub,o.subc||PH,46));
+ if(o.flare!==false)s+=flare(lt*700,(o.y||900)-fs*0.4,T,'B',1.1,0.9);return s}}
+
+/* VS : duel de deux valeurs (gauche verte, droite rouge) */
+function VS(a,b,o={}){return (lt,d,T)=>{let s=bg('#040506');const sp=eo(lt/0.35);
+ s+=`<polygon points="0,0 ${f(560*sp+20)},0 ${f(500*sp-40)},${H} 0,${H}" fill="#04140B"/><polygon points="${W},0 ${f(W-520*sp)},0 ${f(W-580*sp+60)},${H} ${W},${H}" fill="#16050A"/>`;
+ s+=L(560,0,500,H,'#fff',6,`opacity="${f(sp*0.8)}"`);
+ const side=(x,v,col,del)=>{const p=pop(lt,del,0.3);return G(`translate(${x} 900) scale(${f(p)})`,T_(0,-170,v[0],fit(v[0],50,380,'vt'),col,{fam:'vt',ls:2})+T_(0,40,v[1],fit(v[1],160,320,'anton'),col,{fam:'anton',w:400})+(v[2]?T_(0,130,v[2],44,'#fff',{w:500}):''))};
+ s+=side(260,a,o.ca||PH,0.1)+side(820,b,o.cb||RED,0.3);
+ s+=G(`translate(530 ${f(900+Math.sin(T*8)*4)}) scale(${f(pop(lt,0.45,0.25))})`,C(0,0,70,'#fff')+T_(0,22,'VS',60,BK,{fam:'anton',w:400}));return s}}
+
+/* FLOOD : fond bleu plein + mot blanc */
+function FLOOD(small,big,o={}){return (lt,d,T)=>{let s=bgFlood(T,o.col||BLU);const fs=fit(big,o.size||230,900,'tight');const p=inn(lt,0.05,0.25);
+ s+=OP(inn(lt),T_(540,800,small,fit(small,64,900),'#fff',{w:500}));s+=G(`translate(540 ${f(960+(1-p)*60)})`,OP(p,T_(0,0,big,fs,'#fff',{w:800,ls:-6})));
+ s+=flare(lt*600+100,560,T,'B',1.2,0.8);return s}}

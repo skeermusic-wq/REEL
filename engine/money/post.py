@@ -34,7 +34,7 @@ def post(img, pp, idx):
     if d > 0:
         q = np.floor(a * 5 + BAY + 0.5) / 5
         a = a * (1 - d) + q * d
-    a = a + GRAIN[idx % 8] * 0.35
+    a = a + GRAIN[idx % 8] * 0.2
     j = int(pp.get('jit', 0))
     if j:
         r = np.random.default_rng(idx)

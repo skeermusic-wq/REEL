@@ -3,8 +3,6 @@
 <style>
 @font-face{font-family:'Anton';src:url(fonts/anton.woff2)}
 @font-face{font-family:'VT';src:url(fonts/vt323.woff2)}
-@font-face{font-family:'Silk';src:url(fonts/silk.woff2)}
-@font-face{font-family:'Silk';font-weight:700;src:url(fonts/silkb.woff2)}
 @font-face{font-family:'Mono';font-weight:700;src:url(fonts/mono.woff2)}
 @font-face{font-family:'Serif';src:url(fonts/serif.woff2)}
 @font-face{font-family:'Serif';font-style:italic;src:url(fonts/serifi.woff2)}
@@ -13,19 +11,20 @@
 @font-face{font-family:'Tight';font-weight:500;src:url(fonts/tight5.woff2)}
 html,body{margin:0;background:#000;overflow:hidden}
 svg{display:block}
-
 </style></head>
 <body>
 <svg id="s" font-family="'Tight'" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
 <script>
 /* =========================================================
-   MOTEUR « money » : rétro-futur, CRT, dithering, ASCII,
-   chrome sur grille néon, flares, typo cinétique.
+   MOTEUR « money » v2 — style NEO GLASS
+   Noir profond, lueurs aurore, verre dépoli à liseré lumineux,
+   objets irisés, orbites chrome, particules, ondes,
+   transitions lumineuses (flares, fuites de lumière, pellicule).
    ========================================================= */
 const W=1080,H=1920;
-/* palette */
-const BK='#050607',PH='#3DFF8F',PHD='#0C4F2C',BLU='#2B59FF',BLU2='#7A9BFF',ORG='#FF5A1F',CRM='#F1E9D6',INK='#141414',
-      CHR='#DCE8EE',RED='#FF2D3A',YEL='#FFD23F',WHT='#F4F7F6',RAIN=['#FF2A2A','#FF8A1F','#FFD23F','#3DDC5C','#2BA8FF'];
+/* palette de base + accents (modifiables dans s.part : ACC, ACC2, ACC3) */
+const BK='#03040A',WHT='#F4F6FF',MINT='#3DFFB0',RED='#FF3D5A',GOLD='#FFC94D';
+let ACC='#3B6BFF',ACC2='#A45CFF',ACC3='#3DFFB0';
 /* utilitaires */
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const eo=x=>1-Math.pow(1-clamp(x),3);
@@ -33,7 +32,6 @@ const eo5=x=>1-Math.pow(1-clamp(x),5);
 const ei=x=>Math.pow(clamp(x),2.2);
 const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const eb=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
-const el=x=>{x=clamp(x);return x===0||x===1?x:Math.pow(2,-10*x)*Math.sin((x*10-0.75)*2*Math.PI/3)+1};
 const lerp=(a,b,p)=>a+(b-a)*p;
 const rnd=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
 const nz=(x,s=0)=>{const i=Math.floor(x),fr=x-i,u=fr*fr*(3-2*fr);return lerp(rnd(i+s*57),rnd(i+1+s*57),u)*2-1};
@@ -41,50 +39,55 @@ const f=n=>Math.round(n*10)/10;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
 const mix=(a,b,p)=>{const A=hx(a),B=hx(b);return '#'+A.map((v,i)=>Math.round(lerp(v,B[i],clamp(p))).toString(16).padStart(2,'0')).join('')};
+let _uid=0;const UID=p=>p+(_uid++);
 /* primitives SVG */
 const R=(x,y,w,h,fill,r=0,ex='')=>`<rect x="${f(x)}" y="${f(y)}" width="${f(Math.max(0,w))}" height="${f(Math.max(0,h))}" rx="${r}" fill="${fill}" ${ex}/>`;
 const C=(x,y,r,fill,ex='')=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(Math.max(0,r))}" fill="${fill}" ${ex}/>`;
 const G=(tr,inner,ex='')=>`<g transform="${tr}" ${ex}>${inner}</g>`;
 const L=(x1,y1,x2,y2,col,w=2,ex='')=>`<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}" stroke="${col}" stroke-width="${w}" ${ex}/>`;
-const OP=(a,inner)=>`<g opacity="${f(clamp(a)*100)/100}">${inner}</g>`;
-/* textes : familles disponibles */
-const FAM={tight:"'Tight'",anton:"'Anton'",vt:"'VT'",silk:"'Silk'",mono:"'Mono'",serif:"'Serif'"};
+const OP=(a,inner)=>a<=0.004?'':`<g opacity="${f(clamp(a)*100)/100}">${inner}</g>`;
+const FAM={tight:"'Tight'",anton:"'Anton'",vt:"'VT'",mono:"'Mono'",serif:"'Serif'"};
+const FW={anton:0.5,tight:0.56,vt:0.5,mono:0.6,serif:0.43};
+function fit(txt,size,maxW,fam='tight'){const w=String(txt).length*size*(FW[fam]||0.56);return w>maxW?Math.floor(size*maxW/w):size}
 function T_(x,y,txt,size,fill,o={}){const fam=FAM[o.fam||'tight'],wt=o.w||(o.fam==='tight'||!o.fam?800:400),anc=o.a||'middle';
- return `<text x="${f(x)}" y="${f(y)}" font-family="${fam}" font-size="${size}" font-weight="${wt}" ${o.it?'font-style="italic"':''} fill="${fill}" text-anchor="${anc}" ${o.ls!=null?`letter-spacing="${o.ls}"`:''} ${o.ex||''}>${esc(txt)}</text>`}
+ return `<text x="${f(x)}" y="${f(y)}" font-family="${fam}" font-size="${f(size)}" font-weight="${wt}" ${o.it?'font-style="italic"':''} fill="${fill}" text-anchor="${anc}" ${o.ls!=null?`letter-spacing="${o.ls}"`:''} ${o.ex||''}>${esc(txt)}</text>`}
 const bg=c=>R(0,0,W,H,c);
-const FLASH=(a,c='#fff')=>a>0.003?R(0,0,W,H,c,0,`opacity="${f(clamp(a)*100)/100}"`):'';
+const FLASH=(a,c='#fff')=>a>0.004?R(0,0,W,H,c,0,`opacity="${f(clamp(a)*100)/100}"`):'';
 const spark=(x,y,r,col='#fff',rot=0)=>`<path transform="translate(${f(x)} ${f(y)}) rotate(${f(rot)})" d="M0,${f(-r)} Q0,0 ${f(r)},0 Q0,0 0,${f(r)} Q0,0 ${f(-r)},0 Q0,0 0,${f(-r)}Z" fill="${col}"/>`;
-const DEFS=`<defs>
-<linearGradient id="flO" x1="0" x2="1"><stop offset="0" stop-color="#FF5A1F" stop-opacity="0"/><stop offset=".42" stop-color="#FF7A2F" stop-opacity=".55"/><stop offset=".5" stop-color="#FFF4E0"/><stop offset=".58" stop-color="#FF7A2F" stop-opacity=".55"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></linearGradient>
-<linearGradient id="flB" x1="0" x2="1"><stop offset="0" stop-color="#2B59FF" stop-opacity="0"/><stop offset=".42" stop-color="#5C86FF" stop-opacity=".6"/><stop offset=".5" stop-color="#EAF0FF"/><stop offset=".58" stop-color="#5C86FF" stop-opacity=".6"/><stop offset="1" stop-color="#2B59FF" stop-opacity="0"/></linearGradient>
-<linearGradient id="flG" x1="0" x2="1"><stop offset="0" stop-color="#3DFF8F" stop-opacity="0"/><stop offset=".42" stop-color="#3DFF8F" stop-opacity=".55"/><stop offset=".5" stop-color="#EFFFF5"/><stop offset=".58" stop-color="#3DFF8F" stop-opacity=".55"/><stop offset="1" stop-color="#3DFF8F" stop-opacity="0"/></linearGradient>
+/* définitions (recalculées à chaque image pour suivre ACC) */
+function defs(T){const rot=f(T*40%360);return `<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${mix(ACC,'#fff',0.35)}"/><stop offset=".55" stop-color="${ACC}"/><stop offset="1" stop-color="${ACC2}"/></linearGradient>
+<linearGradient id="accH" x1="0" x2="1"><stop offset="0" stop-color="${ACC}"/><stop offset="1" stop-color="${ACC2}"/></linearGradient>
+<linearGradient id="irid" gradientTransform="rotate(${rot} .5 .5)"><stop offset="0" stop-color="${ACC2}"/><stop offset=".3" stop-color="${mix(ACC2,'#fff',0.5)}"/><stop offset=".5" stop-color="${ACC}"/><stop offset=".75" stop-color="${ACC3}"/><stop offset="1" stop-color="${ACC2}"/></linearGradient>
+<linearGradient id="irid2" gradientTransform="rotate(${f((T*40+120)%360)} .5 .5)"><stop offset="0" stop-color="${ACC3}"/><stop offset=".4" stop-color="#ffffff"/><stop offset=".6" stop-color="${ACC}"/><stop offset="1" stop-color="${ACC2}"/></linearGradient>
+<linearGradient id="glassF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity=".12"/><stop offset=".7" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
+<linearGradient id="rimC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${mix(ACC,'#fff',0.4)}"/><stop offset=".5" stop-color="${ACC2}" stop-opacity=".25"/><stop offset="1" stop-color="${ACC3}"/></linearGradient>
+<linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#7C8794"/><stop offset=".5" stop-color="#E9EEF5"/><stop offset=".7" stop-color="#5A6470"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="iconF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1E27"/><stop offset="1" stop-color="#08090D"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset=".5" stop-color="#F2B53A"/><stop offset="1" stop-color="#9A6511"/></linearGradient>
+<linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".95"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="areaA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${ACC}" stop-opacity=".5"/><stop offset="1" stop-color="${ACC}" stop-opacity="0"/></linearGradient>
+<linearGradient id="areaR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${RED}" stop-opacity=".5"/><stop offset="1" stop-color="${RED}" stop-opacity="0"/></linearGradient>
+<linearGradient id="flW" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="${mix(ACC,'#fff',0.5)}" stop-opacity=".6"/><stop offset=".5" stop-color="#fff"/><stop offset=".55" stop-color="${mix(ACC,'#fff',0.5)}" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="flO" x1="0" x2="1"><stop offset="0" stop-color="#FF6A2A" stop-opacity="0"/><stop offset=".45" stop-color="#FF9A50" stop-opacity=".6"/><stop offset=".5" stop-color="#FFF4E6"/><stop offset=".55" stop-color="#FF9A50" stop-opacity=".6"/><stop offset="1" stop-color="#FF6A2A" stop-opacity="0"/></linearGradient>
+<radialGradient id="coW"><stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="${mix(ACC,'#fff',0.5)}" stop-opacity=".7"/><stop offset="1" stop-color="${ACC}" stop-opacity="0"/></radialGradient>
 <radialGradient id="coO"><stop offset="0" stop-color="#FFF6E8"/><stop offset=".25" stop-color="#FF8A3F" stop-opacity=".7"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient>
-<radialGradient id="coB"><stop offset="0" stop-color="#F2F5FF"/><stop offset=".25" stop-color="#6A8EFF" stop-opacity=".7"/><stop offset="1" stop-color="#2B59FF" stop-opacity="0"/></radialGradient>
-<radialGradient id="coG"><stop offset="0" stop-color="#F0FFF6"/><stop offset=".25" stop-color="#3DFF8F" stop-opacity=".7"/><stop offset="1" stop-color="#3DFF8F" stop-opacity="0"/></radialGradient>
-<radialGradient id="glG"><stop offset="0" stop-color="#3DFF8F" stop-opacity=".45"/><stop offset="1" stop-color="#3DFF8F" stop-opacity="0"/></radialGradient>
-<radialGradient id="glB"><stop offset="0" stop-color="#2B59FF" stop-opacity=".55"/><stop offset="1" stop-color="#2B59FF" stop-opacity="0"/></radialGradient>
-<radialGradient id="glO"><stop offset="0" stop-color="#FF5A1F" stop-opacity=".5"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient>
-<radialGradient id="glW"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-<radialGradient id="glR"><stop offset="0" stop-color="#FF2D3A" stop-opacity=".55"/><stop offset="1" stop-color="#FF2D3A" stop-opacity="0"/></radialGradient>
-<linearGradient id="chr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".38" stop-color="#C9D6DE"/><stop offset=".5" stop-color="#3B4A55"/><stop offset=".53" stop-color="#E9F2F6"/><stop offset=".75" stop-color="#8FA3B0"/><stop offset="1" stop-color="#F4FAFC"/></linearGradient>
-<linearGradient id="chrD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6FBFD"/><stop offset=".45" stop-color="#6E8391"/><stop offset=".55" stop-color="#1D262D"/><stop offset="1" stop-color="#B9C8D2"/></linearGradient>
-<linearGradient id="chrL" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#9DB0BC"/><stop offset="1" stop-color="#2A353D"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C2"/><stop offset=".45" stop-color="#E8B23A"/><stop offset=".52" stop-color="#7A5410"/><stop offset=".56" stop-color="#FFE38A"/><stop offset="1" stop-color="#B47F1C"/></linearGradient>
-<linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></linearGradient>
-<linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".9"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
-<linearGradient id="areaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3DFF8F" stop-opacity=".45"/><stop offset="1" stop-color="#3DFF8F" stop-opacity="0"/></linearGradient>
-<linearGradient id="areaR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF2D3A" stop-opacity=".45"/><stop offset="1" stop-color="#FF2D3A" stop-opacity="0"/></linearGradient>
-<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
-<radialGradient id="vigL" cx=".5" cy=".5" r=".8"><stop offset=".6" stop-color="#5A3A10" stop-opacity="0"/><stop offset="1" stop-color="#5A3A10" stop-opacity=".28"/></radialGradient>
-<pattern id="pDot" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.3" fill="#000" opacity=".09"/></pattern>
-<pattern id="pDotW" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.1" fill="#fff" opacity=".07"/></pattern>
+<radialGradient id="g1"><stop offset="0" stop-color="${ACC}" stop-opacity=".75"/><stop offset="1" stop-color="${ACC}" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="${ACC2}" stop-opacity=".7"/><stop offset="1" stop-color="${ACC2}" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="${ACC3}" stop-opacity=".6"/><stop offset="1" stop-color="${ACC3}" stop-opacity="0"/></radialGradient>
+<radialGradient id="gR"><stop offset="0" stop-color="${RED}" stop-opacity=".7"/><stop offset="1" stop-color="${RED}" stop-opacity="0"/></radialGradient>
+<radialGradient id="gW"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gO"><stop offset="0" stop-color="#FF7A2A" stop-opacity=".9"/><stop offset=".5" stop-color="#FF2D55" stop-opacity=".45"/><stop offset="1" stop-color="#FF2D55" stop-opacity="0"/></radialGradient>
+<radialGradient id="gM"><stop offset="0" stop-color="#FF4FD8" stop-opacity=".85"/><stop offset=".5" stop-color="#8A3BFF" stop-opacity=".4"/><stop offset="1" stop-color="#8A3BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
 <filter id="b2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
 <filter id="b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
 <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
 <filter id="b16" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
 <filter id="b30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
-<filter id="mbX" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="38 0"/></filter>
-<filter id="mbY" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="0 38"/></filter>
-<filter id="mbS" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="14 0"/></filter>
-<clipPath id="cpPort"><circle cx="540" cy="900" r="330"/></clipPath>
-</defs>`;
+<filter id="b60" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<filter id="mbX" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="40 0"/></filter>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>`}

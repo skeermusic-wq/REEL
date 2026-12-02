@@ -4,10 +4,10 @@ Une ligne par vidéo terminée et vérifiée. Statut par plateforme : `oui` (pub
 
 | slug | compte | url | légende (1re ligne) | instagram | youtube | tiktok |
 |---|---|---|---|---|---|---|
-| eternuement-retenu | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/e310c3fdb417b20e37deeb9204b8df4a85e8098b/videos/eternuement-retenu.mp4 | Et si tu retenais un éternuement de toutes tes forces ? | oui | oui | non |
-| chewing-gum-avale | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/80805107843f7f4ddee7f840d66b01ef72e8c95c/videos/chewing-gum-avale.mp4 | Et si tu avalais ton chewing-gum ? | oui | oui | non |
-| doigts-fripes | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/e925d7dee3dad5eb75e10ae8a179361da630dd3b/videos/doigts-fripes.mp4 | Et si tes doigts fripés étaient un ordre de ton cerveau ? | oui | oui | non |
-| trou-traverse-terre | automotive.stark | https://raw.githubusercontent.com/skeermusic-wq/REEL/158ccdfa23cfd8f36960a067487a3d66e8628e45/videos/trou-traverse-terre.mp4 | Et si tu sautais dans un trou qui traverse toute la Terre ? | oui | oui | non |
+| eternuement-retenu | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/e310c3fdb417b20e37deeb9204b8df4a85e8098b/videos/eternuement-retenu.mp4 | Et si tu retenais un éternuement de toutes tes forces ? | oui | oui | - |
+| chewing-gum-avale | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/80805107843f7f4ddee7f840d66b01ef72e8c95c/videos/chewing-gum-avale.mp4 | Et si tu avalais ton chewing-gum ? | oui | oui | - |
+| doigts-fripes | corpuscience | https://raw.githubusercontent.com/skeermusic-wq/REEL/e925d7dee3dad5eb75e10ae8a179361da630dd3b/videos/doigts-fripes.mp4 | Et si tes doigts fripés étaient un ordre de ton cerveau ? | oui | oui | - |
+| trou-traverse-terre | automotive.stark | https://raw.githubusercontent.com/skeermusic-wq/REEL/158ccdfa23cfd8f36960a067487a3d66e8628e45/videos/trou-traverse-terre.mp4 | Et si tu sautais dans un trou qui traverse toute la Terre ? | oui | oui | oui |
 | voiture-soleil | automotive.stark | https://raw.githubusercontent.com/skeermusic-wq/REEL/e270fba8fb92c626f3b1a680f57236b60a21b70c/videos/voiture-soleil.mp4 | Et si tu partais au Soleil en voiture ? | oui | oui | non |
 | casque-espace | automotive.stark | https://raw.githubusercontent.com/skeermusic-wq/REEL/c825a9463ed11413c0288de0cef3c0a83eda9c8d/videos/casque-espace.mp4 | Et si tu enlevais ton casque dans l'espace ? | oui | oui | non |
 | larmes-espace | automotive.stark | https://raw.githubusercontent.com/skeermusic-wq/REEL/cbdf111f44a4ee90413b9d6529146212617d1eba/videos/larmes-espace.mp4 | Et si tu pleurais dans l'espace ? | oui | oui | non |

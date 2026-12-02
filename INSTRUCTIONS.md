@@ -51,14 +51,14 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
 - Windsor `execute_action` : connector `instagram`, action `create_video_post`, account = id du compte, params `{"video_url": <URL>, "caption": "<première phrase du script>\n\n#tag1 #tag2 #tag3 #tag4"}`. Maximum 4 hashtags pertinents. Publier uniquement si la vidéo a été vérifiée.
 - Puis publier aussi sur YouTube Shorts et TikTok (vidéo choisie selon la règle du stock), uniquement sur les comptes du même thème :
 
-  | Compte | YouTube (connector `youtube`, account) | TikTok (connector `tiktok_organic`, account) |
+  | Compte | YouTube (Windsor, connector `youtube`, account) | TikTok |
   |---|---|---|
-  | corpuscience | `143787` (chaîne Corpusience) | `_000MklNdzZyAMuxBAgRznMpr5tDNB3OYOYz` (Corpuscience) |
-  | automotive.stark | `143783` (chaîne Achka) | `_000oLiU7f6clRuhei5gOgIhVEcQu7_Idz64` (Skrzi.fs) |
+  | corpuscience | `143787` (chaîne Corpusience) | AUCUN : le TikTok de corpuscience est géré à la main par le créateur, ne rien y publier |
+  | automotive.stark | `143783` (chaîne Achka) | skrzi.fs via METRICOOL (pas Windsor) |
 
   - YouTube : action `upload_video`, params `{"video_url": <URL>, "title": "<première phrase du script> #Shorts" (100 caractères max), "description": "<première phrase>\n\n#Shorts #tag1 #tag2 #tag3", "tags": [...], "category_id": "28", "made_for_kids": false, "privacy_status": "public"}`.
   - YouTube = UNIQUEMENT des Shorts, jamais de vidéo 16/9. Avant l'envoi, vérifier avec ffprobe que out.mp4 fait 1080x1920 (9:16, vertical) et dure moins de 180 s ; sinon ne pas publier sur YouTube et le signaler. Dans le compte rendu, donner le lien au format `https://www.youtube.com/shorts/<video_id>` (pas `watch?v=`). Le format long n'est fait que si le créateur le demande explicitement.
-  - TikTok : action `create_video_post`, params `{"video_url": <URL>, "caption": <même légende qu'Instagram>}`.
+  - TikTok (automotive.stark uniquement) : Metricool `createScheduledPost`, blogId `8500631`, date = maintenant + 3 minutes (heure de Paris), info : `autoPublish` true, `providers` [{"network":"tiktok"}], `media` [<URL>], `text` = même légende qu'Instagram, `publicationDate` {dateTime, timezone "Europe/Paris"}, `tiktokData` {"title": <première phrase>, "privacyOption": "PUBLIC_TO_EVERYONE", "isAigc": true, "autoAddMusic": false}. Le titre TikTok est obligatoire. Metricool copie la vidéo chez lui, on peut ensuite la retirer du dépôt. Vérifier ensuite le statut avec `getScheduledPosts` ; statut stock `oui` seulement si publié. Pour corpuscience : ne rien publier sur TikTok et laisser `-` dans la colonne tiktok du stock.
   - Une seule tentative par plateforme. Si YouTube ou TikTok échoue, ne pas bloquer le reste : noter l'erreur exacte dans le compte rendu. Ne jamais publier sur un compte de l'autre thème.
 - Ensuite supprimer le fichier du dépôt (commit + push). Ne pas supprimer les publications.
 - Ajouter le sujet dans `topics_done.md` (commit + push).

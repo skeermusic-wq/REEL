@@ -13,6 +13,7 @@
 - Et si tu enlevais ton casque dans l'espace ?
 - Et si tu pleurais dans l'espace ?
 - Et si tu pétais dans l'espace ?
+- Et si tu partais six mois dans l'espace ? (grandir de 5 cm)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

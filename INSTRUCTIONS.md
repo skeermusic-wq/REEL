@@ -5,7 +5,14 @@ Ce dépôt contient le moteur de montage. Chaque exécution part d'un environnem
 ## Comptes
 - automotive.stark : science, espace, automobile. Moteur `engine/space`. Compte Windsor Instagram id `17841432536227610`.
 - corpuscience : santé, corps humain, médecine. Moteur `engine/medical`. Compte Windsor Instagram id `17841436711745674`.
-Ne jamais publier sur l'autre compte. Connecteur Windsor : `instagram`.
+- levraiprix (« Le Vrai Prix ») : l'argent caché derrière les choses. Moteur `engine/money` (style Neo Glass) : lire `engine/money/DA.md` AVANT d'écrire s.part. Comptes de publication : voir le tableau de la section 5.
+Ne jamais publier sur un compte d'un autre thème. Connecteur Windsor : `instagram`.
+
+### Règles propres à levraiprix
+- Sujet : piocher dans `idees_levraiprix.md` (ou un sujet du même esprit), jamais déjà dans topics_done.md. Alterner les formats : pourquoi c'est si cher / si peu cher, combien ça coûte à fabriquer, combien gagne vraiment..., le prix réel de..., pièges marketing, business cachés, objets qui valaient une fortune.
+- Script : mêmes trois hooks, mais la première phrase est une affirmation choc ou une question (ex. « Ce qui rapporte le plus à McDo, ce n'est pas ton Big Mac. C'est le sol sous tes pieds. »). 180 à 210 mots (environ 58 s), humour léger, chiffres vérifiés par recherche web ; conversions ou estimations marquées « environ » à l'oral et « ≈ » à l'écran ; ne jamais inventer un chiffre (une courbe entre deux vrais chiffres doit le dire). CTA « Dis-moi en commentaire : ... ? » avec deux choix.
+- Montage : `cat a.part h.part h2.part b.part s.part c.part d.part e.part > index.html`. Choisir dans s.part une palette unie liée au sujet (ACC, ACC2, ACC3 proches). Une scène toutes les 1 à 1,5 s, environ 36 scènes. Logo `PART('LE VRAI PRIX',{fam:'anton',size:150,sub:'<SUJET EN MAJUSCULES>'})` dans la première pause. SFX : `cat sfx_lib.py sfx_auto.py sfx_mix.py > sfx.py && python3 sfx.py` (pas de fichier de cues). Rendu environ 10 min ; mux avec `-preset veryfast -crf 20 -maxrate 9M -bufsize 18M` (sinon le fichier dépasse 100 Mo).
+- Légende : la première phrase du script, ligne vide, 4 hashtags maximum.
 
 ## 1. Choisir le sujet
 - Lire `topics_done.md` et ne rien répéter. Si possible, lire aussi les dernières légendes du compte via Windsor (get_fields puis get_data, connecteur instagram).
@@ -55,6 +62,9 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
   |---|---|---|
   | corpuscience | `143787` (chaîne Corpusience) | AUCUN : le TikTok de corpuscience est géré à la main par le créateur, ne rien y publier |
   | automotive.stark | `143783` (chaîne Achka) | skrzi.fs via METRICOOL (pas Windsor) |
+  | levraiprix | À BRANCHER | À BRANCHER |
+
+  levraiprix Instagram : Windsor account À BRANCHER. Tant qu'une plateforme de levraiprix est « À BRANCHER », ne RIEN publier dessus : garder la vidéo dans le stock avec le statut `non` (elle partira dès que le compte sera indiqué ici), et le dire dans le compte rendu.
 
   - YouTube : action `upload_video`, params `{"video_url": <URL>, "title": "<première phrase du script> #Shorts" (100 caractères max), "description": "<première phrase>\n\n#Shorts #tag1 #tag2 #tag3", "tags": [...], "category_id": "28", "made_for_kids": false, "privacy_status": "public"}`.
   - YouTube = UNIQUEMENT des Shorts, jamais de vidéo 16/9. Avant l'envoi, vérifier avec ffprobe que out.mp4 fait 1080x1920 (9:16, vertical) et dure moins de 180 s ; sinon ne pas publier sur YouTube et le signaler. Dans le compte rendu, donner le lien au format `https://www.youtube.com/shorts/<video_id>` (pas `watch?v=`). Le format long n'est fait que si le créateur le demande explicitement.

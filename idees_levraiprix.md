@@ -1,0 +1,31 @@
+# Idées de sujets pour levraiprix (barrer ou retirer une fois faites)
+- Le safran coûte plus cher que l'or au poids
+- La vanille, pollinisée à la main fleur par fleur
+- Les lunettes : presque tout le marché appartient à une seule entreprise
+- Les montres de luxe : pourquoi 50 000 € pour donner l'heure
+- Le popcorn au cinéma, le vrai business des salles
+- Le hot-dog Ikea à 1 €
+- Les vols à 10 € de Ryanair
+- Les consoles vendues à perte
+- Les t-shirts à 3 € : qui paie la différence ?
+- Combien coûte vraiment un iPhone à fabriquer
+- Combien coûte une canette de Coca à produire
+- Une paire de baskets à 150 € : la vraie répartition du prix
+- Combien coûte un billet de banque à fabriquer
+- Combien gagne vraiment un youtubeur pour 1 million de vues
+- Combien gagne un pilote de ligne
+- Combien touche une star pour un post Instagram
+- Combien gagne un footballeur de Ligue 2
+- Le prix d'une journée de porte-avions
+- Un séjour de touriste sur l'ISS
+- Le prix d'une Formule 1 complète
+- Les prix en ,99
+- Pourquoi le lait est toujours au fond du supermarché
+- La musique en magasin qui te fait dépenser plus
+- Les billets de concert à prix dynamique
+- Comment gagnent leur argent les applis gratuites
+- Le sel, payé comme un salaire
+- La tulipe qui a ruiné des Hollandais
+- L'eau en bouteille vs l'eau du robinet
+- Les cartes de fidélité des supermarchés
+- Les médicaments génériques vs de marque

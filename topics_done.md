@@ -25,3 +25,7 @@
 - Et si tes doigts fripés étaient un ordre de ton cerveau ?
 - Et si tu passais plus d'une heure par jour dans le noir ? (clignement)
 - Et si tu faisais craquer tes doigts pendant 60 ans ? (Donald Unger, Ig Nobel)
+## levraiprix (l'argent caché derrière les choses)
+- Le diamant, la plus grosse arnaque marketing du siècle (De Beers)
+- L'encre d'imprimante, le liquide le plus cher de chez toi
+- McDo, géant de l'immobilier (Harry Sonneborn)

@@ -23,3 +23,4 @@
 - Et si tu avalais ton chewing-gum ?
 - Et si tes doigts fripés étaient un ordre de ton cerveau ?
 - Et si tu passais plus d'une heure par jour dans le noir ? (clignement)
+- Et si tu faisais craquer tes doigts pendant 60 ans ? (Donald Unger, Ig Nobel)

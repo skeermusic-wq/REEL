@@ -25,6 +25,7 @@
 - Et si tes doigts fripés étaient un ordre de ton cerveau ?
 - Et si tu passais plus d'une heure par jour dans le noir ? (clignement)
 - Et si tu faisais craquer tes doigts pendant 60 ans ? (Donald Unger, Ig Nobel)
+- Et si tu avais le hoquet pendant 68 ans ? (Charles Osborne, théorie des branchies)
 ## levraiprix (l'argent caché derrière les choses)
 - Le diamant, la plus grosse arnaque marketing du siècle (De Beers)
 - L'encre d'imprimante, le liquide le plus cher de chez toi

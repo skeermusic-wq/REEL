@@ -5,7 +5,7 @@ Ce dépôt contient le moteur de montage. Chaque exécution part d'un environnem
 ## Comptes
 - automotive.stark : science, espace, automobile. Moteur `engine/space`. Compte Windsor Instagram id `17841432536227610`.
 - corpuscience : santé, corps humain, médecine. Moteur `engine/medical`. Compte Windsor Instagram id `17841436711745674`.
-- levraiprix (« Le Vrai Prix ») : l'argent caché derrière les choses. Moteur `engine/money` (style Neo Glass) : lire `engine/money/DA.md` AVANT d'écrire s.part. Comptes de publication : voir le tableau de la section 5.
+- levraiprix (« Le Vrai Prix ») : l'argent caché derrière les choses. Compte Windsor Instagram id `17841475693199551` (levraiprix.fr). Moteur `engine/money` (style Neo Glass) : lire `engine/money/DA.md` AVANT d'écrire s.part. Comptes de publication : voir le tableau de la section 5.
 Ne jamais publier sur un compte d'un autre thème. Connecteur Windsor : `instagram`.
 
 ### Règles propres à levraiprix
@@ -62,9 +62,9 @@ Dossier de travail neuf `W`. Copier `engine/<style>/*` dans W, ajouter voice.mp3
   |---|---|---|
   | corpuscience | `143787` (chaîne Corpusience) | AUCUN : le TikTok de corpuscience est géré à la main par le créateur, ne rien y publier |
   | automotive.stark | `143783` (chaîne Achka) | skrzi.fs via METRICOOL (pas Windsor) |
-  | levraiprix | À BRANCHER | À BRANCHER |
+  | levraiprix | `147504` (chaîne Le Vrai Prix, levraixprix@gmail.com) | AUCUN : le TikTok de levraiprix est géré à la main par le créateur, ne rien y publier |
 
-  levraiprix Instagram : Windsor account À BRANCHER. Tant qu'une plateforme de levraiprix est « À BRANCHER », ne RIEN publier dessus : garder la vidéo dans le stock avec le statut `non` (elle partira dès que le compte sera indiqué ici), et le dire dans le compte rendu.
+  levraiprix Instagram : Windsor account `17841475693199551` (levraiprix.fr). Pour levraiprix : laisser `-` dans la colonne tiktok du stock.
 
   - YouTube : action `upload_video`, params `{"video_url": <URL>, "title": "<première phrase du script> #Shorts" (100 caractères max), "description": "<première phrase>\n\n#Shorts #tag1 #tag2 #tag3", "tags": [...], "category_id": "28", "made_for_kids": false, "privacy_status": "public"}`.
   - YouTube = UNIQUEMENT des Shorts, jamais de vidéo 16/9. Avant l'envoi, vérifier avec ffprobe que out.mp4 fait 1080x1920 (9:16, vertical) et dure moins de 180 s ; sinon ne pas publier sur YouTube et le signaler. Dans le compte rendu, donner le lien au format `https://www.youtube.com/shorts/<video_id>` (pas `watch?v=`). Le format long n'est fait que si le créateur le demande explicitement.

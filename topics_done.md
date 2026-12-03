@@ -34,3 +34,4 @@
 - L'encre d'imprimante, le liquide le plus cher de chez toi
 - McDo, géant de l'immobilier (Harry Sonneborn)
 - Le pop-corn au cinéma, le vrai business des salles
+- Les lunettes : Ray-Ban, Oakley, Prada et les magasins, un seul géant (EssilorLuxottica)

@@ -1,7 +1,6 @@
 # Idées de sujets pour levraiprix (barrer ou retirer une fois faites)
 - Le safran coûte plus cher que l'or au poids
 - La vanille, pollinisée à la main fleur par fleur
-- Les lunettes : presque tout le marché appartient à une seule entreprise
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
 - Le hot-dog Ikea à 1 €
 - Les vols à 10 € de Ryanair

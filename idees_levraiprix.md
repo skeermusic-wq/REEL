@@ -3,7 +3,6 @@
 - La vanille, pollinisée à la main fleur par fleur
 - Les lunettes : presque tout le marché appartient à une seule entreprise
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
-- Le popcorn au cinéma, le vrai business des salles
 - Le hot-dog Ikea à 1 €
 - Les vols à 10 € de Ryanair
 - Les consoles vendues à perte

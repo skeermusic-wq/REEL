@@ -14,6 +14,7 @@
 - Et si tu pleurais dans l'espace ?
 - Et si tu pétais dans l'espace ?
 - Et si tu partais six mois dans l'espace ? (grandir de 5 cm)
+- Et si tu tombais dans un trou noir ? (spaghettification, figé à l'horizon)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

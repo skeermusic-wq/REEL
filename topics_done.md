@@ -17,6 +17,7 @@
 - Et si tu tombais dans un trou noir ? (spaghettification, figé à l'horizon)
 - Et si tu sautais de l'espace ? (Felix Baumgartner, 39 km, Mach 1,25, ligne de Kármán)
 - Et si tu envoyais ta voiture dans l'espace ? (Tesla Roadster de Starman, Falcon Heavy 2018, Don't panic, 6 % de chances de toucher la Terre en un million d'années)
+- Et si tu garais ta voiture sur Vénus ? (465 °C, ≈ 90 fois la pression, Venera 13 127 min, jour plus long que l'année, Soleil à l'ouest)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

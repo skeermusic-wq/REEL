@@ -40,3 +40,4 @@
 - Le pop-corn au cinéma, le vrai business des salles
 - Les lunettes : Ray-Ban, Oakley, Prada et les magasins, un seul géant (EssilorLuxottica)
 - Les vols à 10 € de Ryanair : options (≈ 24 € par passager, 4,7 Md€) et aides des aéroports (Carcassonne 8,9 M€)
+- La pièce d'un centime coûte plus cher que sa valeur (≈ 1,65 c Monnaie de Paris, ≈ 1,4 Md€ zone euro, fin du penny US le 12/11/2025, billet et seigneuriage)

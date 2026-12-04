@@ -8,7 +8,6 @@
 - Combien coûte vraiment un iPhone à fabriquer
 - Combien coûte une canette de Coca à produire
 - Une paire de baskets à 150 € : la vraie répartition du prix
-- Combien coûte un billet de banque à fabriquer
 - Combien gagne vraiment un youtubeur pour 1 million de vues
 - Combien gagne un pilote de ligne
 - Combien touche une star pour un post Instagram

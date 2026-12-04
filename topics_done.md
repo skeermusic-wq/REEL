@@ -31,6 +31,7 @@
 - Et si tu avais le hoquet pendant 68 ans ? (Charles Osborne, théorie des branchies)
 - Et si ton estomac se digérait lui-même ? (paroi renouvelée en 3-5 jours, Barry Marshall et H. pylori)
 - Et si on déroulait tes intestins ? (≈ 8 m, plus court vivant que mort, 32 m² et pas un terrain de tennis, neurones et sérotonine)
+- Et si tu ne te coupais plus jamais les ongles ? (≈ 3,5 mm/mois, Shridhar Chillal 66 ans, 909,6 cm, pouce 197,8 cm, mythe des ongles qui poussent après la mort)
 ## levraiprix (l'argent caché derrière les choses)
 - Le diamant, la plus grosse arnaque marketing du siècle (De Beers)
 - L'encre d'imprimante, le liquide le plus cher de chez toi

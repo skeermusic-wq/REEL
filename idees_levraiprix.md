@@ -3,7 +3,6 @@
 - La vanille, pollinisée à la main fleur par fleur
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
 - Le hot-dog Ikea à 1 €
-- Les vols à 10 € de Ryanair
 - Les consoles vendues à perte
 - Les t-shirts à 3 € : qui paie la différence ?
 - Combien coûte vraiment un iPhone à fabriquer

@@ -37,3 +37,4 @@
 - McDo, géant de l'immobilier (Harry Sonneborn)
 - Le pop-corn au cinéma, le vrai business des salles
 - Les lunettes : Ray-Ban, Oakley, Prada et les magasins, un seul géant (EssilorLuxottica)
+- Les vols à 10 € de Ryanair : options (≈ 24 € par passager, 4,7 Md€) et aides des aéroports (Carcassonne 8,9 M€)

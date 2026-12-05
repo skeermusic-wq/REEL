@@ -46,3 +46,4 @@
 - Les vols à 10 € de Ryanair : options (≈ 24 € par passager, 4,7 Md€) et aides des aéroports (Carcassonne 8,9 M€)
 - La pièce d'un centime coûte plus cher que sa valeur (≈ 1,65 c Monnaie de Paris, ≈ 1,4 Md€ zone euro, fin du penny US le 12/11/2025, billet et seigneuriage)
 - La vanille, pollinisée à la main (fleur ≈ 1 jour, Edmond Albius 12 ans en 1841, ≈ 600 fleurs/kg, 2e épice après le safran, 600 $/kg en 2018, < 1 % du goût vanille vient des gousses, vanilline ≈ 85 % pétrochimie)
+- Le hot-dog Ikea, un appât (Kamprad 1953 café-biscuits, restaurant 1960, marge ≈ 5 % jamais plus de 10 %, hot-dog fin des années 80 ≈ 50 centimes, 2 € en France, FY2019 : 680 M de clients, 2,15 Md€, 1 milliard de boulettes/an, « la boulette, meilleur vendeur de canapés » Gerd Diewald 2015)

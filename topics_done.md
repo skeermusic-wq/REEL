@@ -35,6 +35,7 @@
 - Et si on déroulait tes intestins ? (≈ 8 m, plus court vivant que mort, 32 m² et pas un terrain de tennis, neurones et sérotonine)
 - Et si tu ne te coupais plus jamais les ongles ? (≈ 3,5 mm/mois, Shridhar Chillal 66 ans, 909,6 cm, pouce 197,8 cm, mythe des ongles qui poussent après la mort)
 - Et si ton corps brillait dans le noir ? (biophotons, Kobayashi 2009 : 5 hommes, CCD à -120 °C, 1000 fois sous le seuil de l'œil, joues puis cou puis front, pic vers 16 h ≈ double de 10 h ; Calgary 2025 : la lueur des souris baisse après la mort)
+- Et si tu bâillais avant la fin de cette vidéo ? (bâillement contagieux : ≈ 6 fois sur 10 rien qu'en y pensant, humain 6,5 s vs souris 0,8 s, longueur liée à la taille du cerveau (Gallup 2016), hypothèse du refroidissement du cerveau, fœtus qui bâillent, étude 2026 Current Biology femmes enceintes, 21 chiens sur 29 (2008))
 ## levraiprix (l'argent caché derrière les choses)
 - Le diamant, la plus grosse arnaque marketing du siècle (De Beers)
 - L'encre d'imprimante, le liquide le plus cher de chez toi

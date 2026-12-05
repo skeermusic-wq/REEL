@@ -18,6 +18,7 @@
 - Et si tu sautais de l'espace ? (Felix Baumgartner, 39 km, Mach 1,25, ligne de Kármán)
 - Et si tu envoyais ta voiture dans l'espace ? (Tesla Roadster de Starman, Falcon Heavy 2018, Don't panic, 6 % de chances de toucher la Terre en un million d'années)
 - Et si tu garais ta voiture sur Vénus ? (465 °C, ≈ 90 fois la pression, Venera 13 127 min, jour plus long que l'année, Soleil à l'ouest)
+- Et si tu conduisais une voiture sur Mars ? (≈ 4 cm/s Curiosity, délai 3 à 22 min, joyeux anniversaire 2013, Opportunity 90 jours → ≈ 15 ans, 45 km, marathon en 11 ans, tempête 2018, « ma batterie est faible »)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

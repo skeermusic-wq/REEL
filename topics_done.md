@@ -43,3 +43,4 @@
 - Les lunettes : Ray-Ban, Oakley, Prada et les magasins, un seul géant (EssilorLuxottica)
 - Les vols à 10 € de Ryanair : options (≈ 24 € par passager, 4,7 Md€) et aides des aéroports (Carcassonne 8,9 M€)
 - La pièce d'un centime coûte plus cher que sa valeur (≈ 1,65 c Monnaie de Paris, ≈ 1,4 Md€ zone euro, fin du penny US le 12/11/2025, billet et seigneuriage)
+- La vanille, pollinisée à la main (fleur ≈ 1 jour, Edmond Albius 12 ans en 1841, ≈ 600 fleurs/kg, 2e épice après le safran, 600 $/kg en 2018, < 1 % du goût vanille vient des gousses, vanilline ≈ 85 % pétrochimie)

@@ -20,6 +20,5 @@
 - Comment gagnent leur argent les applis gratuites
 - Le sel, payé comme un salaire
 - La tulipe qui a ruiné des Hollandais
-- L'eau en bouteille vs l'eau du robinet
 - Les cartes de fidélité des supermarchés
 - Les médicaments génériques vs de marque

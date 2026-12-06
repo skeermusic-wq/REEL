@@ -21,6 +21,7 @@
 - Et si tu conduisais une voiture sur Mars ? (≈ 4 cm/s Curiosity, délai 3 à 22 min, joyeux anniversaire 2013, Opportunity 90 jours → ≈ 15 ans, 45 km, marathon en 11 ans, tempête 2018, « ma batterie est faible »)
 - Et si tu faisais le plein sur Titan ? (centaines de fois plus d'hydrocarbures liquides que le pétrole et le gaz terrestres, pluie et mers de méthane, ≈ 1,5 × la pression, -179 °C, voler avec des ailes, pas d'oxygène donc pas de combustion, Dragonfly 2034)
 - Et si ta voiture roulait presque à la vitesse de la lumière ? (plus de 7 tours de la Terre par seconde, Paris-Marseille ≈ 2 ms, Lune ≈ 1,3 s, étoiles tassées devant et bleues, noir derrière, grain de 1 µg ≈ 1,5 t de TNT, ≈ 2 millions de mégatonnes, sonde Parker < 1/1000 de c, temps ÷ ≈ 70 à 99,99 %, 1 an → 70 ans, contrôle technique expiré)
+- Et si tu posais le pied sur une étoile à neutrons ? (crêpe, cœur d'étoile géante, plus lourde que le Soleil dans ≈ 20 km, morceau de sucre ≈ poids de l'humanité, gravité ≈ 200 milliards × Terre, téléphone lâché d'1 m ≈ 7 millions km/h, montagnes < 1 mm, pulsars > 700 tours/s, magnétar efface les cartes bancaires à mi-chemin de la Lune, collisions → or, GW170817)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

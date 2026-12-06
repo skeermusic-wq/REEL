@@ -40,6 +40,7 @@
 - Et si ton corps brillait dans le noir ? (biophotons, Kobayashi 2009 : 5 hommes, CCD à -120 °C, 1000 fois sous le seuil de l'œil, joues puis cou puis front, pic vers 16 h ≈ double de 10 h ; Calgary 2025 : la lueur des souris baisse après la mort)
 - Et si tu bâillais avant la fin de cette vidéo ? (bâillement contagieux : ≈ 6 fois sur 10 rien qu'en y pensant, humain 6,5 s vs souris 0,8 s, longueur liée à la taille du cerveau (Gallup 2016), hypothèse du refroidissement du cerveau, fœtus qui bâillent, étude 2026 Current Biology femmes enceintes, 21 chiens sur 29 (2008))
 - Et si ton ventre gargouillait parce qu'il fait le ménage ? (complexe moteur migrant toutes les ≈ 1,5 à 2 h à jeun, phase III 5 à 10 min, « concierge de l'intestin » Szurszewski 1969, restes/mucus/bactéries vers le gros intestin, plus d'air que de nourriture donc ça résonne, borborygme mot grec onomatopéique, petit-déj de 450 kcal = ≈ 3 h 30 de pause, beaucoup de ces vagues la nuit)
+- Et si manger ta glace en cinq secondes doublait ton risque d'avoir mal au crâne ? (mal de tête de la crème glacée : Kaczorowski BMJ 2002, 145 collégiens, 100 ml, < 5 s vs > 30 s, 27 % vs 13 % ; Taïwan 8 359 ados 40,6 % ; Serrador Harvard 2012, 13 volontaires, eau glacée à la paille, artère cérébrale antérieure qui se dilate ; douleur référée au front via le trijumeau ; cerveau sans capteur de douleur)
 ## levraiprix (l'argent caché derrière les choses)
 - Le diamant, la plus grosse arnaque marketing du siècle (De Beers)
 - L'encre d'imprimante, le liquide le plus cher de chez toi

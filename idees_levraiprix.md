@@ -13,7 +13,6 @@
 - Le prix d'une journée de porte-avions
 - Un séjour de touriste sur l'ISS
 - Le prix d'une Formule 1 complète
-- Les prix en ,99
 - Pourquoi le lait est toujours au fond du supermarché
 - La musique en magasin qui te fait dépenser plus
 - Les billets de concert à prix dynamique

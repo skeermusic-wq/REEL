@@ -23,6 +23,7 @@
 - Et si ta voiture roulait presque à la vitesse de la lumière ? (plus de 7 tours de la Terre par seconde, Paris-Marseille ≈ 2 ms, Lune ≈ 1,3 s, étoiles tassées devant et bleues, noir derrière, grain de 1 µg ≈ 1,5 t de TNT, ≈ 2 millions de mégatonnes, sonde Parker < 1/1000 de c, temps ÷ ≈ 70 à 99,99 %, 1 an → 70 ans, contrôle technique expiré)
 - Et si tu posais le pied sur une étoile à neutrons ? (crêpe, cœur d'étoile géante, plus lourde que le Soleil dans ≈ 20 km, morceau de sucre ≈ poids de l'humanité, gravité ≈ 200 milliards × Terre, téléphone lâché d'1 m ≈ 7 millions km/h, montagnes < 1 mm, pulsars > 700 tours/s, magnétar efface les cartes bancaires à mi-chemin de la Lune, collisions → or, GW170817)
 - Et si tu partais en vacances sur la planète où il pleut du verre ? (HD 189733 b, 64 al, bleue mesurée par Hubble 2013, nuages de particules de silicate/verre, 13 fois plus près de son étoile que Mercure du Soleil, année ≈ 2 jours, ≈ 1 000 °C, vents > 8 000 km/h, pluie de verre à l'horizontale, JWST 2024 sulfure d'hydrogène = odeur d'œuf pourri)
+- Et si tu roulais en voiture sur la plus petite lune de Mars ? (Deimos ≈ 15 km, gravité > 3 000 fois plus faible, toi ≈ une lettre, voiture ≈ un paquet de pâtes, clés ≈ 26 s pour tomber d'1 m, roues qui patinent, vitesse de libération ≈ 20 km/h, Phobos tombe ≈ 2 m/siècle et sera déchiquetée, Swift/Gulliver 1726 deux lunes, découverte Asaph Hall 1877 = 151 ans)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

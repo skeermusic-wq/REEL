@@ -25,6 +25,7 @@
 - Et si tu partais en vacances sur la planète où il pleut du verre ? (HD 189733 b, 64 al, bleue mesurée par Hubble 2013, nuages de particules de silicate/verre, 13 fois plus près de son étoile que Mercure du Soleil, année ≈ 2 jours, ≈ 1 000 °C, vents > 8 000 km/h, pluie de verre à l'horizontale, JWST 2024 sulfure d'hydrogène = odeur d'œuf pourri)
 - Et si tu roulais en voiture sur la plus petite lune de Mars ? (Deimos ≈ 15 km, gravité > 3 000 fois plus faible, toi ≈ une lettre, voiture ≈ un paquet de pâtes, clés ≈ 26 s pour tomber d'1 m, roues qui patinent, vitesse de libération ≈ 20 km/h, Phobos tombe ≈ 2 m/siècle et sera déchiquetée, Swift/Gulliver 1726 deux lunes, découverte Asaph Hall 1877 = 151 ans)
 - Et si tu sautais dans Jupiter ? (pas de surface, Galileo 7/12/1995 ≈ 170 000 km/h, 228 g, plasma ≈ 16 000 °C, 58 min puis silence à ≈ 22 atm, gravité ≈ 2,5 ×, ≈ 1 000 bars et 1 000 °C, hydrogène liquide puis métallique à ≈ 2 millions de bars, sucre dans le café)
+- Et si la Terre avait des anneaux comme Saturne ? (arche visible en plein jour, Saturne ≈ 273 000 km de large pour ≈ 10 m d'épaisseur, ≈ 99 % de glace, ciel éclairé la nuit, trait fin vu de l'équateur, ombre sur l'hémisphère d'hiver ; Monash/Tomkins 2024 EPSL : anneau possible il y a ≈ 466 Ma, 21 cratères à moins de 30° de l'équateur, hypothèse de refroidissement Hirnantien ; ring rain NASA 2018 : anneaux disparus dans 100 à 300 Ma)
 ## corpuscience (santé, corps humain, médecine)
 - Et si tu restais éveillé 11 jours ?
 - Et si tu ne mangeais que des pâtes ?

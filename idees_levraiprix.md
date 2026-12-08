@@ -2,7 +2,6 @@
 - Le safran coûte plus cher que l'or au poids
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
 - Les t-shirts à 3 € : qui paie la différence ?
-- Combien coûte vraiment un iPhone à fabriquer
 - Combien coûte une canette de Coca à produire
 - Une paire de baskets à 150 € : la vraie répartition du prix
 - Combien gagne vraiment un youtubeur pour 1 million de vues

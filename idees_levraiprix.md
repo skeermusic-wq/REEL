@@ -1,5 +1,4 @@
 # Idées de sujets pour levraiprix (barrer ou retirer une fois faites)
-- Le safran coûte plus cher que l'or au poids
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
 - Les t-shirts à 3 € : qui paie la différence ?
 - Combien coûte une canette de Coca à produire

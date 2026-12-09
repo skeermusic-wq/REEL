@@ -3,7 +3,6 @@
 - Les t-shirts à 3 € : qui paie la différence ?
 - Combien coûte une canette de Coca à produire
 - Une paire de baskets à 150 € : la vraie répartition du prix
-- Combien gagne vraiment un youtubeur pour 1 million de vues
 - Combien gagne un pilote de ligne
 - Combien touche une star pour un post Instagram
 - Combien gagne un footballeur de Ligue 2

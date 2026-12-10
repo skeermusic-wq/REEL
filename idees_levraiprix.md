@@ -8,7 +8,6 @@
 - Un séjour de touriste sur l'ISS
 - Le prix d'une Formule 1 complète
 - Pourquoi le lait est toujours au fond du supermarché
-- La musique en magasin qui te fait dépenser plus
 - Les billets de concert à prix dynamique
 - Comment gagnent leur argent les applis gratuites
 - Le sel, payé comme un salaire

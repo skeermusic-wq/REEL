@@ -2,7 +2,6 @@
 - Les montres de luxe : pourquoi 50 000 € pour donner l'heure
 - Les t-shirts à 3 € : qui paie la différence ?
 - Combien coûte une canette de Coca à produire
-- Combien gagne un pilote de ligne
 - Combien touche une star pour un post Instagram
 - Combien gagne un footballeur de Ligue 2
 - Le prix d'une journée de porte-avions

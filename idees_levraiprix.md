@@ -10,5 +10,4 @@
 - Les billets de concert à prix dynamique
 - Comment gagnent leur argent les applis gratuites
 - Le sel, payé comme un salaire
-- Les cartes de fidélité des supermarchés
 - Les médicaments génériques vs de marque

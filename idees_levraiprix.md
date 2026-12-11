@@ -5,7 +5,6 @@
 - Combien touche une star pour un post Instagram
 - Combien gagne un footballeur de Ligue 2
 - Le prix d'une journée de porte-avions
-- Un séjour de touriste sur l'ISS
 - Le prix d'une Formule 1 complète
 - Pourquoi le lait est toujours au fond du supermarché
 - Les billets de concert à prix dynamique

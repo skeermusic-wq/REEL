@@ -6,7 +6,6 @@
 - Combien gagne un footballeur de Ligue 2
 - Le prix d'une journée de porte-avions
 - Le prix d'une Formule 1 complète
-- Pourquoi le lait est toujours au fond du supermarché
 - Les billets de concert à prix dynamique
 - Comment gagnent leur argent les applis gratuites
 - Les médicaments génériques vs de marque

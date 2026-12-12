@@ -9,5 +9,4 @@
 - Pourquoi le lait est toujours au fond du supermarché
 - Les billets de concert à prix dynamique
 - Comment gagnent leur argent les applis gratuites
-- Le sel, payé comme un salaire
 - Les médicaments génériques vs de marque

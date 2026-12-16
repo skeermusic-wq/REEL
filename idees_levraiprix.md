@@ -2,4 +2,3 @@
 - Les t-shirts à 3 € : qui paie la différence ?
 - Combien gagne un footballeur de Ligue 2
 - Comment gagnent leur argent les applis gratuites
-- Les médicaments génériques vs de marque

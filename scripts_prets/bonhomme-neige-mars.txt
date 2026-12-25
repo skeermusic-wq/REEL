@@ -1,0 +1,26 @@
+automotive.stark — bonhomme-neige-mars (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 25/12/2026 au matin jusqu'au reset du 01/01/2027)
+
+Et si tu faisais un bonhomme de neige sur Mars ?
+Aux pôles, il fait jusqu'à moins cent vingt-trois degrés. Parfait pour Noël.
+Et ce qui tombe du ciel, personne ne s'y attend.
+Reste jusqu'à la fin, parce que ton bonhomme a un gros problème.
+Sur Mars, il neige vraiment. Mais pas comme chez toi.
+La plupart du temps, c'est de la neige carbonique. Du gaz carbonique gelé. Le même que la fumée des concerts.
+Et ses flocons ? Des petits cubes. Plus fins qu'un cheveu. À peu près la taille d'un globule rouge.
+Il existe aussi de la neige d'eau. En deux mille huit, la sonde Phoenix l'a vue tomber au laser, depuis des nuages à quatre kilomètres de haut.
+Sauf qu'elle disparaît avant de toucher le sol.
+La neige carbonique, elle, se pose. Assez pour marcher en raquettes. Mais jamais plus d'environ un mètre.
+Tu poses la tête. Et là, le retournement.
+Ton bonhomme ne fondra jamais. Il passera directement de la glace au gaz.
+Pas de flaque. Pas de carotte par terre. Juste un nuage de gaz carbonique. Le même que tu expires.
+Dis-moi en commentaire : tu ferais ton bonhomme sur Mars ou sur Terre ?
+
+Faits vérifiés :
+- NASA/JPL « NASA Explores a Winter Wonderland on Mars » (22/12/2022) : jusqu'à -123 °C aux pôles ; flocons de glace carbonique « cube-shaped » et « smaller than the width of a human hair » (Sylvain Piqueux, JPL) ; neige aux pôles, sous les nuages, la nuit ; « No region of Mars gets more than a few feet of snow » ; « you could snowshoe across it » ; la neige carbonique atteint le sol, la neige d'eau se sublime avant. https://www.nasa.gov/missions/mars-reconnaissance-orbiter/nasa-explores-a-winter-wonderland-on-mars
+- MIT News 19/06/2012 (Hu, Cahoy, Zuber, données MGS et MRO) : particules de neige carbonique « about the size of a red blood cell », 8 à 22 µm au nord, 4 à 13 µm au sud ; Cahoy : « you would probably see it as a fog ». https://news.mit.edu/2012/co2-snow-on-mars-0619
+- JPL 29/09/2008 : Phoenix, instrument laser, neige depuis des nuages à ≈ 4 km, « vaporizing before reaching the ground ». https://www.jpl.nasa.gov/news/nasa-mars-lander-sees-falling-snow-soil-data-suggest-liquid-past/
+- Physique : le CO2 ne peut pas être liquide sous ≈ 5,1 atm, donc à la pression martienne la glace carbonique se sublime (connaissance générale). Glace carbonique = effets de fumée en spectacle (connaissance générale). « environ un mètre » = conversion de « a few feet ».
+À revérifier avant montage : « La plupart du temps » (neige carbonique majoritaire) formulé prudemment.
+Légende : Et si tu faisais un bonhomme de neige sur Mars ?
+
+#espace #mars #noel #science

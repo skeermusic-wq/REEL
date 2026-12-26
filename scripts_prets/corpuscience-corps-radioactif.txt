@@ -1,0 +1,26 @@
+corpuscience — corps-radioactif (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 26/12/2026 au matin jusqu'au reset du 01/01/2027)
+
+Et si tu étais radioactif, en ce moment même ?
+Pendant que tu regardes cette vidéo, des milliers d'atomes se désintègrent dans ton corps. Chaque seconde.
+Et d'où ils viennent, personne ne s'y attend.
+Reste jusqu'à la fin, parce que la personne qui dort à côté de toi est concernée aussi.
+Le coupable, c'est le potassium. Tu en as environ cent quarante grammes dans le corps.
+Une toute petite partie est radioactive : le potassium quarante.
+Résultat : environ cinq mille désintégrations par seconde, rien que pour lui.
+Ajoute le carbone quatorze : environ trois mille de plus.
+Ces atomes ont été fabriqués dans des étoiles, avant même la naissance de la Terre.
+Et chaque seconde, environ cinq cents rayons gamma sortent de toi, et partent dans la pièce.
+Voilà le retournement. Dormir huit heures à côté de quelqu'un, c'est recevoir un tout petit peu de sa radioactivité.
+Environ l'équivalent d'une banane et demie, selon un ingénieur du MIT. Parce que la banane aussi est pleine de potassium.
+C'est minuscule, et totalement normal.
+Dis-moi en commentaire : tu gardes ton voisin de lit, ou tu passes au lit simple ?
+
+Faits vérifiés :
+- Health Physics Society (Ask the Experts) : 40K dans une personne de 70 kg ≈ 5 000 Bq (« 5,000 atoms undergoing radioactive decay each second » ; la même page donne aussi ≈ 4,2 kBq), « about 500 gamma rays are produced each second », 14C ≈ 3,08 kBq, potassium = 0,2 % du corps (≈ 140 g pour 70 kg). https://hps.org/ate_faq/faqradbods/
+- MIT Ask an Engineer (Michael Short, 2018) : « Sleeping next to someone for eight hours gives you about one and a half bananas worth of a dose ». https://engineering.mit.edu/ask-an-engineer/do-humans-emit-radiation
+- PBS Frontline : dormir 8 h à côté de quelqu'un ≈ 2 mrem, dû au potassium radioactif de l'autre. https://www.pbs.org/wgbh/pages/frontline/shows/reaction/interact/facts.html
+- Potassium 40 : demi-vie ≈ 1,25 milliard d'années, formé dans les étoiles avant le Système solaire (nucléosynthèse).
+Sécurité : aucun conseil, aucun test, dose présentée comme minuscule et normale.
+Légende : Et si tu étais radioactif, en ce moment même ?
+
+#corpshumain #science #radioactivité #santé

@@ -1,0 +1,30 @@
+automotive.stark — cafe-espace (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 26/12/2026 au matin jusqu'au reset du 01/01/2027)
+
+Et si tu buvais ton café du matin dans l'espace ?
+Tu retournes ta tasse. Rien ne tombe. Ton café flotte en boule devant ton nez.
+Et la façon dont les astronautes le boivent, personne ne s'y attend.
+Reste jusqu'à la fin, parce que le pire, c'est ce qu'il y a dedans.
+Là-haut, le café se boit à la paille, dans un sachet.
+Deux mille huit. L'astronaute Don Pettit en a marre.
+Il arrache une feuille de plastique de son manuel de vol. Il la plie en goutte.
+Et ça marche. Le café remonte tout seul le long du pli.
+Le premier gobelet de l'espace est né d'un manuel déchiré.
+Deux mille quinze. Une machine à expresso italienne arrive sur la Station spatiale.
+Samantha Cristoforetti boit le premier expresso de l'espace. En uniforme de Star Trek.
+Et maintenant, le retournement.
+L'eau de ce café vient en partie de la sueur des astronautes. De leur souffle. Et de leur pipi.
+Jusqu'à quatre-vingt-dix-huit pour cent de l'eau est recyclée.
+Ton café d'hier devient ton café de demain.
+Dis-moi en commentaire : café de l'espace, oui ou jamais ?
+
+Faits vérifiés :
+- Space.com (n° 6154) : Don Pettit, mission STS-126 (Endeavour) ; les astronautes boivent tout « avec des sachets argentés et des pailles en plastique » ; gobelet fait d'un morceau de plastique « arraché à son classeur de mission » (Flight Data File), plié en forme de goutte fermée à un bout ; la tension de surface retient le café, l'angle étroit le fait remonter (« will wick the coffee up »). https://www.space.com/6154-astronaut-invents-coffee-cup.html
+- Space.com (n° 29301) : gobelet imaginé à bord en 2008 ; 3 mai 2015, Samantha Cristoforetti, machine ISSpresso (Lavazza et Argotec), premier service dans un sachet à paille puis dans un « Zero-G cup » imprimé en 3D ; tenue de capitaine Star Trek ; tweet « To boldly brew… ». https://www.space.com/29301-astronaut-boldly-brews-space-coffee.html
+- Guinness World Records « First espresso machine in space » : ISSpresso, mai 2015, Lavazza, Argotec et l'ASI ; 3 mai 2015 à 12 h 44 GMT, premier expresso goûté par Cristoforetti. https://www.guinnessworldrecords.com/world-records/414603-first-espresso-machine-in-space
+- NPR (04/05/2015) : haut d'uniforme Star Trek. https://www.npr.org/sections/thetwo-way/2015/05/04/404241117/space-shot-italian-astronaut-boldly-brews-espresso-on-space-station
+- NASA (20/06/2023) : le système de survie de l'ISS a démontré qu'il peut récupérer près de 98 % de l'eau ; humidité du souffle et de la sueur captée par déshumidificateurs, urine distillée sous vide (UPA) puis Brine Processor Assembly ; avant le BPA 93 à 94 %. https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station
+- « En partie » : l'eau potable de l'ISS mélange eau recyclée et eau livrée par cargo. « Ton café d'hier devient ton café de demain » : formule humoristique, non attribuée (la page NASA ne contient pas de citation sur le café).
+- « Rien ne tombe / flotte en boule » : en microgravité un liquide libre forme une sphère par tension de surface (phénomène classique, illustré dans les vidéos de l'ISS).
+Légende : Et si tu buvais ton café du matin dans l'espace ?
+
+#espace #cafe #science #astronaute

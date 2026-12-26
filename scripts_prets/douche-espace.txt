@@ -1,0 +1,24 @@
+automotive.stark — douche-espace (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 26/12/2026 au soir jusqu'au reset du 01/01/2027)
+
+Et si tu prenais une douche dans l'espace ?
+Tu appuies sur le pommeau. L'eau ne tombe pas. Elle s'accroche à ta peau en grosses bulles.
+Et la façon dont les astronautes se lavent, personne ne s'y attend.
+Reste jusqu'à la fin, parce que ce qu'un astronaute a fait en rentrant sur Terre est complètement absurde.
+En mille neuf cent soixante-treize, la station Skylab avait une vraie douche. Un rideau en cylindre, les pieds bloqués au sol, et environ deux litres huit d'eau.
+Sans gravité, l'eau et la mousse collent à tout. Il fallait tout aspirer avant que ça file vers l'électronique.
+Résultat : plus de deux heures pour une seule douche.
+Aujourd'hui, sur la Station spatiale, plus de douche du tout. Une serviette, une poche d'eau tiède, et un shampoing sans rinçage.
+Et la sueur ne coule pas. Elle fait des flaques sur tes bras, sur ta tête, autour de tes yeux.
+Alors Scott Kelly, après presque un an là-haut, a fait un truc en rentrant. Il a sauté dans sa piscine. Tout habillé.
+Dis-moi en commentaire : toi, tu tiendrais combien de jours sans douche dans l'espace ?
+
+Faits vérifiés :
+- Smithsonian NASM, « How to Shower in Space » (Caleb Wong, 18/07/2017) : eau et savon rationnés sur Skylab, environ six pintes d'eau par douche (≈ 2,8 L) ; pieds dans des cale-pieds, bouteille d'eau pressurisée au plafond, paroi cylindrique ignifugée ; mousse et eau aspirées dans un bac de collecte car l'eau perdue menace l'électronique ; « plus de deux heures en moyenne » du début à la fin ; « The lack of gravity causes water and soapsuds to stick to everything » ; ISS : pas de douche, savon liquide, eau et shampoing sans rinçage, serviettes ; Mike Hopkins : « the sweat sticks to you—you have pools of sweat on your arms, your head, around your eyes » ; Scott Kelly, après un an en orbite, « jumped into a swimming pool with all his clothes on ». https://airandspace.si.edu/stories/editorial/how-shower-space
+- Guinness World Records « First shower in space » : Skylab, 14 mai 1973 ; 2,8 litres par utilisation, récupérés ensuite avec un aspirateur. https://guinnessworldrecords.com/world-records/100987-first-shower-in-space
+- Space.com (Karen Nyberg, 9/07/2013) : poche d'eau tiède, shampoing sans rinçage, serviette et peigne ; pas de douche sur la station. https://www.space.com/21946-how-to-wash-hair-space-video.html
+- Agence spatiale canadienne : l'eau ne « coule » pas en microgravité, impossible de prendre une douche comme sur Terre. https://asc-csa.gc.ca/eng/astronauts/living-in-space/personal-hygiene-in-space.asp
+- « Presque un an » : mission de Scott Kelly de 340 jours (2015-2016). « Grosses bulles » : l'eau forme des gouttes qui collent à la peau (tension de surface).
+- Retournement volontairement différent du script cafe-espace (pas de recyclage de l'eau).
+Légende : Et si tu prenais une douche dans l'espace ?
+
+#espace #astronaute #science #nasa

@@ -1,0 +1,25 @@
+automotive.stark — voiture-rouille-mars (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 27/12/2026 au matin jusqu'au reset du 01/01/2027)
+
+Et si tu laissais ta voiture rouiller sur Mars ?
+Toute la planète est couverte d'une poussière de rouille environ cent fois plus fine qu'un cheveu.
+Et pourtant, ce qui arrive à ta voiture, personne ne s'y attend.
+Reste jusqu'à la fin, parce que le soir, la planète rouge te réserve une surprise absurde.
+En deux mille vingt-cinq, des chercheurs ont trouvé le coupable : la ferrihydrite, une rouille qui naît dans l'eau fraîche.
+Donc il y a des milliards d'années, Mars était mouillée. Et elle a rouillé.
+Puis le vent a étalé cette poussière partout. Jusque sur ton pare-brise.
+Sauf que pour rouiller, il faut de l'eau et de l'oxygène.
+Aujourd'hui, l'air de Mars, c'est surtout du gaz carbonique, à moins d'un pour cent de notre pression. L'eau liquide n'y tient pas.
+Résultat : ta carrosserie ne rouillerait presque pas. La planète a rouillé à ta place.
+Le vrai danger, c'est la poussière. En deux mille dix-huit, une tempête géante a eu la peau du robot Opportunity.
+Et le soir, cadeau : sur la planète rouge, le coucher de soleil est bleu.
+Dis-moi en commentaire : tu laisserais ta voiture sur Mars, ou tu la gardes pour rouiller tranquille sur Terre ?
+
+Légende : Et si tu laissais ta voiture rouiller sur Mars ?
+
+#mars #espace #voiture #science
+
+Faits vérifiés :
+- NASA Goddard / Brown, 25/02/2025, Nature Communications (Valantinas et al.) : la ferrihydrite, minéral de fer riche en eau, serait la principale cause de la poussière rouge ; elle se forme en présence d'eau fraîche, à plus basse température que l'hématite ; climat ancien froid mais humide, avant le passage au sec il y a des milliards d'années ; « As Martian winds spread this dust everywhere » ; poussière simulée en grains de moins d'un micromètre (1/100e du diamètre d'un cheveu) — https://www.nasa.gov/solar-system/nasa-new-study-on-why-mars-is-red-supports-potentially-habitable-past
+- Coucher de soleil bleu : Curiosity, sol 956, 15/04/2015, cratère Gale ; la poussière fine laisse mieux passer le bleu près du Soleil — https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/
+- Atmosphère ≈ 95 % de CO2, très peu d'oxygène, pression < 1 % de celle de la Terre (≈ 0,6 %) — https://www.space.com/16903-mars-atmosphere-climate-weather.html
+- Opportunity : mission terminée après la tempête de poussière planétaire de 2018 (dernier contact juin 2018).

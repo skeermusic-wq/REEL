@@ -1,0 +1,26 @@
+automotive.stark — dormir-espace (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 28/12/2026 au matin jusqu'au reset du 01/01/2027)
+
+Et si tu dormais dans l'espace ?
+Seize levers de soleil par jour, et plus de haut ni de bas.
+Et le vrai danger, ce n'est pas du tout celui que tu crois.
+Reste jusqu'à la fin, parce que l'espace règle un problème qui gâche les nuits de millions de couples.
+D'abord, ton lit. Un sac de couchage accroché au mur. Ou au plafond. Aucune différence.
+Le soleil se lève et se couche environ toutes les quatre-vingt-dix minutes.
+Tu fermes les yeux. Tu respires. Et là, problème.
+Sans gravité, l'air chaud ne monte plus. Ton propre gaz carbonique reste autour de ta tête.
+Une bulle invisible. Des astronautes se réveillent en manquant d'air.
+Alors on dort avec une ventilation. Obligatoire.
+Une étude sur des dizaines d'astronautes : environ six heures de sommeil par nuit. La NASA en prévoyait huit et demie.
+Et les trois quarts ont pris des somnifères au moins une fois.
+Mais voilà le retournement.
+Dans l'espace, le ronflement s'effondre. Chez cinq astronautes, il est passé d'environ seize pour cent de la nuit à presque rien.
+Dis-moi en commentaire : tu envoies qui ronfler dans l'espace ?
+
+Légende : Et si tu dormais dans l'espace ?
+
+#espace #astronaute #sommeil #science
+
+Faits vérifiés :
+- ESA Kids « Sleeping in space » : pas de haut ni de bas, sacs de couchage fixés au mur ou au plafond ; bulle de CO2 expiré autour de la tête, réveil en manque d'oxygène, quartiers bien ventilés ; 16 couchers et levers de soleil par 24 h sur l'ISS — https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space
+- Barger et al., Lancet Neurology, août 2014 (EurekAlert 07/08/2014) : 64 astronautes sur 80 missions navette + 21 astronautes ISS ; > 4 200 nuits en vol ; 8,5 h prévues, 5,96 h (navette) et 6,09 h (ISS) en moyenne ; somnifères : 78 % des équipages navette, trois quarts des équipages ISS ; « le soleil se lève et se couche toutes les 90 minutes » — https://www.eurekalert.org/news-releases/541449
+- Elliott et al., 2001 (PubMed 11500354) : 5 sujets, missions navette de 9 ou 16 jours, 77 enregistrements ; indice apnée-hypopnée -55 % (8,3 → 3,4/h) ; ronflement 16,5 % → 0,7 % du temps de sommeil — https://pubmed.ncbi.nlm.nih.gov/11500354/ ; https://www.scientificamerican.com/article/astronauts-sleep-better-i/

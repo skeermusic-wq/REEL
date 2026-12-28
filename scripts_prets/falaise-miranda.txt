@@ -1,0 +1,29 @@
+automotive.stark — falaise-miranda (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 28/12/2026 au soir jusqu'au reset du 01/01/2027)
+
+Et si tu sautais de la plus haute falaise du système solaire ?
+Environ douze minutes de chute libre. Sans parachute.
+Et ce qui t'attend en bas, personne ne s'y attend.
+Reste jusqu'à la fin, parce que la NASA pense que tu pourrais peut-être survivre.
+Direction Uranus. Sa petite lune Miranda, environ quatre cent soixante-dix kilomètres de large.
+Là-bas, une falaise géante, Verona Rupes. Photographiée par Voyager deux en janvier mille neuf cent quatre-vingt-six.
+Sa hauteur ? Peut-être vingt kilomètres. Plus de deux fois l'Everest.
+Tu prends ton élan. Tu sautes.
+Et là, rien. Tu tombes au ralenti.
+La gravité est environ cent trente fois plus faible que sur Terre.
+Une minute. Cinq minutes. Tu sors ton téléphone. Pas de réseau.
+Dix minutes. Tu tombes toujours.
+Au bout d'environ douze minutes, le sol arrive. À environ deux cents kilomètres-heure. La vitesse d'une voiture de course.
+Mais voilà le retournement.
+Avec un bon airbag, la NASA pense que l'atterrissage serait peut-être survivable.
+Le vrai problème, c'est le retour. La Terre est à près de trois milliards de kilomètres.
+Dis-moi en commentaire : tu sautes, ou tu regardes d'en haut ?
+
+Légende : Et si tu sautais de la plus haute falaise du système solaire ?
+
+#espace #uranus #miranda #science
+
+Faits vérifiés :
+- APOD NASA 29/11/2020 « Verona Rupes: Tallest Known Cliff in the Solar System » : environ 20 km (« ten times the depth of the Grand Canyon »), chute d'environ 12 minutes, arrivée à « the speed of a racecar — about 200 kilometers per hour », « might be survivable » avec des airbags ; photographiée par Voyager 2 en 1986 ; origine inconnue (impact ou tectonique) — https://apod.nasa.gov/apod/ap201129.html
+- Wikipédia Verona Rupes : découverte par Voyager 2 en janvier 1986 ; hauteur estimée 5-10 km (Thomas 1988) à 20 km selon les sources, d'où « peut-être vingt kilomètres » ; « plausiblement » la plus haute falaise du système solaire ; nom de la ville de Vérone (Shakespeare) — https://en.wikipedia.org/wiki/Verona_Rupes
+- Miranda : ≈ 470 km de diamètre, gravité de surface 0,076 m/s² (≈ 9,81/0,076 ≈ 130 fois moins que sur Terre, calcul), survol de Voyager 2 le 24/01/1986 — https://en.wikipedia.org/wiki/Miranda_(moon) ; NASA « about 500 km », fille de Prospero dans La Tempête — https://science.nasa.gov/uranus/moons/miranda/
+- Cohérence : chute libre de 20 km à 0,076 m/s² → t ≈ √(2×20000/0,076) ≈ 725 s ≈ 12 min, v ≈ 55 m/s ≈ 200 km/h (calcul) ; Uranus à ≈ 2,6 à 3,2 milliards de km de la Terre, d'où « près de trois milliards »

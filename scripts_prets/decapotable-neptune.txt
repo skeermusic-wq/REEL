@@ -1,0 +1,26 @@
+automotive.stark — decapotable-neptune (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 29/12/2026 au soir jusqu'au reset du 01/01/2027)
+
+Et si tu sortais ta décapotable sur Neptune ?
+Le vent souffle jusqu'à environ deux mille kilomètres-heure. Plus vite que le son.
+Et ce qui t'arrive en premier, ce n'est même pas le vent.
+Reste jusqu'à la fin, parce que le vrai secret de Neptune, c'est un Français qui l'a trouvé. Sans télescope.
+Neptune, c'est à environ quatre milliards et demi de kilomètres du Soleil.
+Premier problème : pas de sol. Que du gaz. Ta voiture coule comme un caillou dans la soupe.
+En haut des nuages, il fait environ moins deux cents degrés. Ton liquide de refroidissement devient un glaçon.
+Et le vent ? Le plus rapide du système solaire. Une F1 à fond, c'est environ trois cent cinquante. Là, c'est presque six fois plus.
+Une seule sonde est passée la voir : Voyager deux, en mille neuf cent quatre-vingt-neuf.
+Mais voilà le retournement.
+Cette planète, personne ne l'a découverte en regardant le ciel.
+En mille huit cent quarante-six, le Français Urbain Le Verrier calcule où elle doit être. Avec un crayon.
+Un astronome allemand pointe son télescope. Elle est là. À un degré près.
+Dis-moi en commentaire : tu sors la décapotable, ou tu laisses la capote ?
+
+Légende : Et si tu sortais ta décapotable sur Neptune ?
+
+#espace #neptune #voiture #science
+
+Faits vérifiés :
+- NASA SVS « Supersonic Wind » : « At high altitudes speeds can exceed 1,100 mph. That is 1.5 times faster than the speed of sound », « the strongest winds in the solar system » — https://svs.gsfc.nasa.gov/11349
+- Guinness World Records : vents de Neptune mesurés par Voyager 2 en 1989, « around 2,400 km per hour », les plus rapides du système solaire — https://www.guinnessworldrecords.com/world-records/76155-fastest-winds-in-the-solar-system ; d'où « jusqu'à environ deux mille » (entre ≈ 1 770 et 2 400 km/h) ; 2 000 / 350 ≈ 5,7, « presque six fois » (calcul)
+- NASA History (22/09/2021) : nuit du 23-24/09/1846, Galle (observatoire de Berlin) observe la planète « only 1 degree from its calculated position » calculée par Le Verrier (Paris) et Adams indépendamment ; Voyager 2 au plus près le 25/08/1989 ; sommet des nuages ≈ 55 K ≈ -218 °C, d'où « environ moins deux cents » — https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet
+- Géante de glace sans surface solide ; ≈ 30 UA ≈ 4,5 milliards de km du Soleil ; Voyager 2 seule sonde à l'avoir visitée (connaissances NASA usuelles)

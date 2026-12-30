@@ -1,0 +1,26 @@
+automotive.stark — drapeaux-lune (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 30/12/2026 au soir jusqu'au reset du 01/01/2027)
+
+Et si tu plantais un drapeau sur la Lune ?
+Ton drapeau à cinq dollars cinquante se retrouverait à environ trois cent quatre-vingt mille kilomètres de chez toi.
+Et ce qui lui arrive ensuite, personne ne s'y attend.
+Reste jusqu'à la fin, parce que le tout premier a mal fini.
+Sur la Lune, il n'y a pas de vent. Un drapeau, ça pend comme une chaussette mouillée.
+Alors la NASA ajoute une barre horizontale. Pour faire croire qu'il flotte.
+Apollo onze. Armstrong et Aldrin n'arrivent pas à tirer la barre jusqu'au bout. Le drapeau fait des vagues.
+Les équipages suivants adorent. Ils laissent la barre exprès à moitié rentrée.
+Et planter le mât ? Le sol est dur. Aldrin ne l'enfonce que de quelques centimètres.
+Six drapeaux plantés au total. En deux mille douze, une sonde en orbite les photographie. Leurs ombres sont encore là.
+Mais là-haut, le Soleil tape sans aucune protection. Ils sont peut-être devenus tout blancs.
+Et le retournement : un seul n'a pas d'ombre. Le tout premier. Au décollage, le souffle du moteur l'a renversé. Aldrin l'a raconté.
+Dis-moi en commentaire : toi, tu planterais quoi sur la Lune ?
+
+Faits vérifiés :
+- NASA JSC History Portal, « Where No Flag Has Gone Before » : drapeau en nylon de 3 × 5 pieds acheté 5,50 $ dans le catalogue des fournitures du gouvernement (Sears = anecdote non vérifiée) ; barre horizontale « to give the illusion of a flag flying in the breeze » ; Apollo 11 : barre télescopique impossible à tirer jusqu'au bout → « ripple effect », les équipages suivants l'ont laissée exprès partiellement rentrée ; mât enfoncé d'environ 15 à 23 cm selon JSC, Aldrin : « only a couple of inches » (Men From Earth). https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/flag/flag.htm
+- BBC Science Focus (11/07/2017) : six drapeaux, un par alunissage ; nylon ordinaire, « long since been bleached white by the Sun » (affirmation non sourcée → « peut-être » à l'oral). https://www.sciencefocus.com/space/is-the-flag-still-on-the-moon
+- Space.com / Universe Today (27/07/2012), Mark Robinson (LROC) : ombres des drapeaux à Apollo 12, 16 et 17 ; « the American flags are still standing and casting shadows at all of the sites, except Apollo 11 » ; « Buzz Aldrin reported that the flag was blown over by the exhaust from the ascent engine during liftoff of Apollo 11 » ; Robinson : « badly faded? ». https://www.space.com/16798-american-flags-moon-apollo-photos.html
+- Distance Terre-Lune moyenne ≈ 384 400 km (connaissance générale) → « environ trois cent quatre-vingt mille ».
+À revérifier avant montage : « Leurs ombres sont encore là » (ombres vues sur 3 sites, Robinson : debout et avec ombre partout sauf Apollo 11).
+
+Légende : Et si tu plantais un drapeau sur la Lune ?
+
+#espace #lune #apollo #science

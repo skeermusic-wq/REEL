@@ -1,0 +1,24 @@
+corpuscience — horloge-figee (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 30/12/2026 au soir jusqu'au reset du 01/01/2027)
+
+Et si ton cerveau arrêtait le temps chaque fois que tu regardes une horloge ?
+Jette un œil sur une trotteuse : la première seconde dure environ un dixième de seconde de trop.
+Et la raison, personne ne s'y attend.
+Reste jusqu'à la fin, parce que ton cerveau te ment peut-être en ce moment même.
+Tes yeux ne glissent jamais en douceur. Ils sautent.
+Environ trois sauts par seconde. Plus de cent cinquante mille par jour.
+Ça s'appelle des saccades.
+Pendant chaque saut, l'image devrait être un flou horrible.
+Mais tu ne le vois jamais. Ton cerveau l'efface.
+Alors il y a un trou dans ton film. Il faut le remplir.
+En deux mille un, des chercheurs de Londres l'ont mesuré.
+Ton cerveau prend l'image d'après, et la recolle en arrière dans le temps, avant même que tes yeux bougent.
+Résultat : la trotteuse semble figée, comme si l'horloge s'était arrêtée.
+Et plus le saut est grand, plus l'illusion est forte.
+Le retournement ? Tu ne vis jamais le présent en direct. Tu vis un montage, retouché par ton cerveau.
+Dis-moi en commentaire : toi aussi, tu as déjà vu une trotteuse se figer ?
+
+Légende prévue : Et si ton cerveau arrêtait le temps chaque fois que tu regardes une horloge ?
+
+#cerveau #illusion #corpshumain #science
+
+Sources : Yarrow, Haggard, Heal, Brown & Rothwell, « Illusory perceptions of space and time preserve cross-saccadic perceptual continuity », Nature 414, 302-305 (2001), UCL (https://openaccess.city.ac.uk/id/eprint/333/2/Illusory_perceptions_of_space_and_time_preserve_cross-saccadic_perceptual_continuity.pdf) : chronostase / illusion de l'horloge arrêtée, perception du chiffre post-saccade prolongée « back in time to approximately 50 ms prior to the start of eye movement », effet croissant avec la durée de la saccade (880 ms vs 811 ms perçus comme 1 s pour 22° vs 55°) ; Yarrow et al., J Cogn Neurosci 16(5) 2004 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050) : surestimation « about 120 ms » ; MIT Schiller Lab (https://web.mit.edu/bcs/schillerlab/research/B-EyeMovements/B1-2.html) : « about 3 saccadic eye movements a second and more than 150,000 a day » ; SR Research : « around 3 saccades each second » ; ScienceABC : saccade ≈ 20 à 100 ms, masquage saccadique (flou effacé).

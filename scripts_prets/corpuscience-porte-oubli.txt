@@ -1,0 +1,28 @@
+corpuscience — porte-oubli (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 31/12/2026 au soir jusqu'au reset du 01/01/2027 vers 22 h 22 UTC)
+
+Et si passer une porte effaçait ta mémoire ?
+Tu entres dans la cuisine, et pouf : tu ne sais plus pourquoi tu es venu.
+Et ce que les scientifiques ont trouvé, personne ne s'y attend.
+Reste jusqu'à la fin, parce que le vrai coupable n'est pas celui que tu crois.
+En deux mille onze, à l'université Notre-Dame, Gabriel Radvansky fait jouer des étudiants à un jeu vidéo.
+Mission : porter un objet d'une table à une autre.
+Même distance, avec ou sans porte au milieu.
+Résultat : après une porte, ils oublient plus souvent ce qu'ils transportent.
+Il refait l'expérience en vrai, avec des boîtes à chaussures. Même résultat.
+Pour lui, une porte, c'est une frontière. Ton cerveau range la scène d'avant et ouvre un nouveau dossier.
+Encore plus fou : en deux mille quatorze, d'autres chercheurs montrent qu'imaginer la porte suffit.
+Mais voilà le retournement. En deux mille vingt et un, une équipe reteste la porte en réalité virtuelle. Aucun effet.
+Sauf quand les volontaires doivent compter en même temps.
+La porte ne vide pas ta tête toute seule. C'est toi, qui penses à dix choses à la fois.
+Dis-moi en commentaire : ça t'arrive combien de fois par jour ?
+
+Faits vérifiés :
+- Université Notre-Dame, communiqué du 17/11/2011 : Gabriel Radvansky, Quarterly Journal of Experimental Psychology ; 3 expériences, environnement virtuel (échanger un objet d'une table à une autre, porte vs même distance dans la pièce) et réel (objets cachés dans des boîtes) ; « Entering or exiting through a doorway serves as an 'event boundary' in the mind, which separates episodes of activity and files them away ». https://provost.nd.edu/news/walking-through-doorways-causes-forgetting-new-research-shows
+- Scientific American : Radvansky, Krawietz & Tamplin ; objets transportés dans des boîtes à chaussures (shoeboxes) dans de vraies pièces du labo ; mémoire moins bonne après une porte qu'après la même distance. https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/
+- BPS Research Digest (14/01/2015) : Lawrence & Peterson, Knox College, Memory 2014 « Mentally walking through doorways causes forgetting » ; marche imaginée à travers une porte → environ 18 % moins bien. https://www.bps.org.uk/research-digest/imagining-walking-through-doorway-triggers-increased-forgetting
+- UCL (9/03/2021), McFadyen & Baumann (étude BMC Psychology 2021 « Doorways do not always cause forgetting ») : expérience 1 en réalité virtuelle, 29 personnes, aucun effet des portes ; expérience 2, 45 personnes avec une tâche de comptage difficile en même temps : effet des portes confirmé ; « the more we multitask, the more likely our memory will be flushed out by doorways ». https://www.ucl.ac.uk/news/2021/mar/analysis-its-not-just-doorways-make-us-forget-what-we-came-next-room
+À l'oral : « dix choses à la fois » est une image, pas un chiffre d'étude.
+Sécurité : aucun conseil, aucun diagnostic (ne pas présenter les oublis comme un symptôme).
+Légende : Et si passer une porte effaçait ta mémoire ?
+
+#corpshumain #cerveau #mémoire #science

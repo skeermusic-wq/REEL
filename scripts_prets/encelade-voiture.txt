@@ -1,0 +1,26 @@
+automotive.stark — encelade-voiture (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 01/01/2027 au soir, reset le 01/01/2027 vers 22 h 22 UTC)
+
+Et si tu garais ta voiture sur la lune qui crache de l'eau ?
+Ton pare-brise gèlerait à environ moins deux cents degrés.
+Et ce qui sort du sol, personne ne s'y attend.
+Reste jusqu'à la fin, parce que le plus fou se cache sous tes roues.
+Cette lune de Saturne, c'est Encelade. Environ cinq cents kilomètres de large, comme l'Arizona.
+C'est la surface la plus blanche et la plus réfléchissante du système solaire. Oublie tes lunettes de soleil, prends un masque de ski.
+Ta voiture d'une tonne n'y pèserait qu'environ douze kilos.
+Au pôle sud, plus de cent jets jaillissent du sol. De l'eau glacée, projetée à environ mille quatre cents kilomètres à l'heure.
+Une partie retombe en neige. Ta voiture, ensevelie.
+Le reste forme un anneau entier de Saturne.
+En deux mille quinze, la sonde Cassini a traversé ces jets à quarante-neuf kilomètres du sol.
+Et le retournement : sous la glace, il y a un océan d'eau salée, avec peut-être des sources chaudes au fond.
+Un des meilleurs endroits pour chercher de la vie. Sous ta place de parking.
+Dis-moi en commentaire : toi, tu te garerais sur Encelade ?
+
+Faits vérifiés :
+- NASA Science, Enceladus (science.nasa.gov/saturn/moons/enceladus) : « only about 310 miles (500 kilometers) across », « About as wide as Arizona » ; « the whitest, most reflective surface in the solar system » ; « about minus 330 degrees Fahrenheit (minus 201 degrees Celsius) » ; 2005, Cassini découvre les jets ; « about 800 miles per hour (400 meters per second) » (≈ 1 440 km/h, calcul) ; « most of it falling like snow back to the moon's surface » ; le reste forme l'anneau E de Saturne ; « likely has hydrothermal vents ».
+- NASA Cassini, Enceladus (science.nasa.gov/mission/cassini/science/enceladus) : « a global subsurface saltwater ocean that might host hydrothermal vents ».
+- JPL Teachable Moment : « over 100 jets make up a feature called a plume » ; survol du 28/10/2015 « at an altitude of only 49 kilometers ».
+- Wikipédia (en) Enceladus : gravité de surface 0,113 m/s² (0,0116 g) → 1 000 kg ≈ 11,6 « kilos » (calcul, poids apparent) ; « more than 100 geysers ».
+
+Légende : Et si tu garais ta voiture sur la lune qui crache de l'eau ?
+
+#espace #saturne #encelade #science

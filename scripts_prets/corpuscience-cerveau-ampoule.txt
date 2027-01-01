@@ -1,0 +1,25 @@
+corpuscience — cerveau-ampoule (script prêt, vidéo non produite : crédits ElevenLabs épuisés, 310 caractères restants le 01/01/2027 à 16 h 55 UTC, script ≈ 1 140 caractères ; reset le 01/01/2027 vers 22 h 22 UTC)
+
+Et si ton cerveau pouvait allumer une ampoule ?
+Il pèse environ deux pour cent de ton corps, mais il dévore environ vingt pour cent de ton énergie.
+Et le plus étrange, ce n'est pas combien il consomme. C'est quand.
+Reste jusqu'à la fin, parce que la légende des champions d'échecs va tomber.
+Au repos, ton cerveau brûle environ quatre cent cinquante calories par jour.
+Ça fait à peu près vingt watts. Une petite ampoule, allumée jour et nuit.
+Chez un nouveau-né, c'est pire : environ soixante pour cent de son énergie part dans son cerveau.
+En face, Frontier, un des plus gros ordinateurs du monde, avale environ vingt et un mégawatts. Un million de fois plus.
+Alors on raconte qu'un grand maître d'échecs brûle six mille calories par jour de tournoi.
+Faux. Ce chiffre vient d'une extrapolation jamais mesurée. L'étude d'origine ne parlait pas de calories.
+Voilà le retournement : réfléchir très fort ne coûte presque rien de plus. Ton cerveau consomme presque pareil, que tu résolves une équation ou que tu regardes le plafond.
+Dis-moi en commentaire : ton cerveau, il est plutôt ampoule ou guirlande de Noël ?
+
+Faits vérifiés :
+- Smithsonian Human Origins : cerveau ≈ 2 % du poids du corps, ≈ 20-25 % de l'énergie totale « just for its basic activity » ; nouveau-né ≈ 60 % de son énergie. https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain
+- Live Science : au repos 20 à 25 % de l'énergie, ≈ 350 kcal/jour (femme) ou 450 (homme) ; penser plus fort coûte « comparatively tiny », budget à peu près constant. https://www.livescience.com/burn-calories-brain.html
+- ≈ 20 watts : calcul, 450 kcal/jour ≈ 21,8 W.
+- Frontier (ORNL) : ≈ 21 MW selon Wikipédia (infobox 24,6 MW) ; 21 MW / 20 W ≈ 1 million (calcul). https://en.wikipedia.org/wiki/Frontier_(supercomputer)
+- 6 000 calories aux échecs : Robert Sapolsky, ESPN 2019 ; extrapolation attribuée à DuBeck, qui dit ne jamais l'avoir faite ; études Leedy & DuBeck (1971/1975) : respiration, tension, muscles, aucune mesure de calories, 11 joueurs 1329-1921, aucun grand maître. https://strandbergbio.substack.com/p/chess-grandmasters-do-not-burn-6000
+Sécurité : aucun conseil, aucune allusion à la perte de poids.
+Légende : Et si ton cerveau pouvait allumer une ampoule ?
+
+#corpshumain #cerveau #science #energie
